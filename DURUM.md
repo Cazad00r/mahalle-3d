@@ -9,6 +9,7 @@ Son güncelleme: 27.12.2026
 4. Görsel geliştirme: yükseltilmiş kaldırım/bordür, yaya geçidi, rögar, yama, kabartmalı dokular, tuğla/taş cephe, perdeli cam, bahçe duvarı, daha iyi araçlar, çalı/moloz, bulutlar.
 5. Canlı dünya: ana caddelerde trafik (34 araç; öndekine ve oyuncuya göre yavaşlar), kaldırımlarda 110 yaya, yapraklı ağaçlar ve turunçgiller, çöp konteyneri, DUR levhası, durak, bank, çocuk parkı, demiryolu direkleri. Mahalle dışı sade silüet (`cevre`, `cevre_yol`). Kare hızı düşükse kalite kendiliğinden azalır (`adapt`).
 6. Düzeltmeler: bölünmüş caddelere refüj (bordür, çim, çalı, palmiye), tek renk çatılar, arsalarda ot ve daha çok ağaç, bulut/gökyüzü kenar çizgisi, daha sıcak gün batımı.
+7. Gerçekçilik ve canlılık: açık sıva tonları, duvarda kir/akıntı izi, camda ufuk yansıması, çıkma, çekme kat, çardak, çamaşır; ana caddede yan yana dükkânlar (dolu vitrin, tente, tabela, kepenk, tezgâh); dokulu palmiye, rüzgârda sallanan ağaçlar, kuş sürüleri, üretilmiş ortam sesleri (N), renk düzenleme. Uzak ayrıntılar çizilmiyor (sokakta ~4,3 → ~3,1 milyon üçgen).
 
 ## Bilinenler / eksikler
 - Gerçek ekran kartlı bir bilgisayarda performans ve görünüm henüz doğrulanmadı (yalnızca başsız tarayıcı).
