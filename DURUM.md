@@ -8,10 +8,11 @@ Son güncelleme: 27.12.2026
 3. Cumhuriyet'e özel bilgisayar sürümü: gerçek mahalle sınırı, 577 bina, Buğday Camii, hastane, kültür merkezi, spor salonu, kanal, demiryolu, uçma modu, gece/gündüz.
 4. Görsel geliştirme: yükseltilmiş kaldırım/bordür, yaya geçidi, rögar, yama, kabartmalı dokular, tuğla/taş cephe, perdeli cam, bahçe duvarı, daha iyi araçlar, çalı/moloz, bulutlar.
 5. Canlı dünya: ana caddelerde trafik (34 araç; öndekine ve oyuncuya göre yavaşlar), kaldırımlarda 110 yaya, yapraklı ağaçlar ve turunçgiller, çöp konteyneri, DUR levhası, durak, bank, çocuk parkı, demiryolu direkleri. Mahalle dışı sade silüet (`cevre`, `cevre_yol`). Kare hızı düşükse kalite kendiliğinden azalır (`adapt`).
+6. Düzeltmeler: bölünmüş caddelere refüj (bordür, çim, çalı, palmiye), tek renk çatılar, arsalarda ot ve daha çok ağaç, bulut/gökyüzü kenar çizgisi, daha sıcak gün batımı.
 
 ## Bilinenler / eksikler
 - Gerçek ekran kartlı bir bilgisayarda performans ve görünüm henüz doğrulanmadı (yalnızca başsız tarayıcı).
-- Mahallenin sokak adları OSM'de yok.
+- Mahallenin sokak adları OSM'de yok. Adres kayıtlarında geçen iki ad (yerleri haritada doğrulanmadı, sahibine sorulacak): Ebulfeyz Elçibey Cad. (Özel Çınar Hastanesi, No 64), Orhan Ekinci Bulvarı (Şehit Hüseyin Birimen Ortaokulu, No 43/1).
 - Kat sayıları, renkler, cepheler, sokak eşyaları, trafik ve yayalar tahmin/kurgu.
 - Araçlar kavşakta birbirine yol vermez; yayalar araç beklemez.
 - İmleç kilidi gömülü görüntüleyicide çalışmayabilir (sürükleyerek bakılır).
