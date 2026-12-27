@@ -10,10 +10,12 @@ Son güncelleme: 27.12.2026
 5. Canlı dünya: ana caddelerde trafik (34 araç; öndekine ve oyuncuya göre yavaşlar), kaldırımlarda 110 yaya, yapraklı ağaçlar ve turunçgiller, çöp konteyneri, DUR levhası, durak, bank, çocuk parkı, demiryolu direkleri. Mahalle dışı sade silüet (`cevre`, `cevre_yol`). Kare hızı düşükse kalite kendiliğinden azalır (`adapt`).
 6. Düzeltmeler: bölünmüş caddelere refüj (bordür, çim, çalı, palmiye), tek renk çatılar, arsalarda ot ve daha çok ağaç, bulut/gökyüzü kenar çizgisi, daha sıcak gün batımı.
 7. Gerçekçilik ve canlılık: açık sıva tonları, duvarda kir/akıntı izi, camda ufuk yansıması, çıkma, çekme kat, çardak, çamaşır; ana caddede yan yana dükkânlar (dolu vitrin, tente, tabela, kepenk, tezgâh); dokulu palmiye, rüzgârda sallanan ağaçlar, kuş sürüleri, üretilmiş ortam sesleri (N), renk düzenleme. Uzak ayrıntılar çizilmiyor (sokakta ~4,3 → ~3,1 milyon üçgen).
+8. **Gerçek veriler:** Overture Maps kayıtlarından 70 gerçek işletme (ad + yaklaşık yer) cephelere yerleşti, uydurma dükkân adları kaldırıldı. Sokak/cadde adları işletme adreslerinden çıkarıldı (`data/sokak_adlari.json`), mavi levhalar eklendi. 7 okul, iki cami, Özel Çınar Hastanesi, Üstün Apt. (30 m). Orhan Ekinci Bulvarı'nın karşı tarafı da ayrıntılı.
 
 ## Bilinenler / eksikler
 - Gerçek ekran kartlı bir bilgisayarda performans ve görünüm henüz doğrulanmadı (yalnızca başsız tarayıcı).
-- Mahallenin sokak adları OSM'de yok. Adres kayıtlarında geçen iki ad (yerleri haritada doğrulanmadı, sahibine sorulacak): Ebulfeyz Elçibey Cad. (Özel Çınar Hastanesi, No 64), Orhan Ekinci Bulvarı (Şehit Hüseyin Birimen Ortaokulu, No 43/1).
+- Sokak adları yalnızca adres kayıtlarıyla desteklenenlerde var: Orhan Ekinci, Hasan Cerit, Yavuz Bülent Bakiler ve Şehitler bulvarları, Ebulfeyz Elçibey Cad., Prof. Dr. Kemal Dal Sk., 108/116/128/140. sokaklar (108 ve 128 tek kayda dayanıyor). Diğerleri sahibine sorulacak.
+- İşletme kayıtları eski olabilir; tabela rengi/tasarımı, vitrin ve kat içi düzen tahmin. İşletme doğru binada ama yanlış dükkân gözünde olabilir.
 - Kat sayıları, renkler, cepheler, sokak eşyaları, trafik ve yayalar tahmin/kurgu.
 - Araçlar kavşakta birbirine yol vermez; yayalar araç beklemez.
 - İmleç kilidi gömülü görüntüleyicide çalışmayabilir (sürükleyerek bakılır).
@@ -22,6 +24,6 @@ Son güncelleme: 27.12.2026
 ## Sıradaki adımlar
 1. Proje sahibinden bilgisayarda akıcılık ve görünüm geri bildirimi.
 2. Sahibinin çekeceği sokak fotoğraflarıyla (iki taraf, yol, köşe + haritadaki yer) bir sokağı bina bina gerçeğe benzetmek.
-3. Sokak adları öğrenilirse tabelalarla eklemek.
+3. Sahibinden kapanan/değişen dükkânları ve eksik sokak adlarını öğrenip `data/` dosyalarını düzeltmek.
 4. Cumhuriyet bitince diğer mahalleler.
 5. Oyun mekanikleri (en son).

@@ -16,4 +16,5 @@ WASD yürü · Shift koş · Boşluk zıpla · Fare bak · F uç (C alçal) · M
 ## Veri ve lisans
 - Yollar, alanlar, yapılar: © OpenStreetMap katkıcıları, ODbL
 - Bina taban izleri: Microsoft GlobalMLBuildingFootprints, ODbL
+- İşletme adları ve konumları: Overture Maps Foundation, places teması (overturemaps.org)
 - Oyun içindeki atıf satırı kaldırılmamalı.

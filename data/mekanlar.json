@@ -1,0 +1,2122 @@
+[
+{
+"n": "Kardeşler Unlu Mamülleri",
+"k": "kafe",
+"s": null,
+"p": [
+35.822857,
+37.01297
+],
+"q": 0.77
+},
+{
+"n": "Shell",
+"k": "akaryakit",
+"s": null,
+"p": [
+35.821556,
+37.013439
+],
+"q": 1.0
+},
+{
+"n": "Boston Drink & Dessert",
+"k": "tatli",
+"s": "Şehitler Bulvarı",
+"p": [
+35.821896,
+37.013523
+],
+"q": 0.71
+},
+{
+"n": "Imkb Ceyhan Anadolu Lisesi",
+"k": "okul",
+"s": null,
+"p": [
+35.823666,
+37.013653
+],
+"q": 0.9
+},
+{
+"n": "M and G Bayan Kuaförü",
+"k": "kuafor",
+"s": "77. Sokak",
+"p": [
+35.823624,
+37.013699
+],
+"q": 0.91
+},
+{
+"n": "7 renk kitap kafe Kırtasiye Ceyhan",
+"k": "kafe",
+"s": null,
+"p": [
+35.824116,
+37.013638
+],
+"q": 0.64
+},
+{
+"n": "Caddes Döner",
+"k": "kafe",
+"s": "77. Sokak",
+"p": [
+35.823708,
+37.013569
+],
+"q": 0.59
+},
+{
+"n": "Ozkatık Cafe",
+"k": "kafe",
+"s": null,
+"p": [
+35.823521,
+37.013245
+],
+"q": 0.56
+},
+{
+"n": "Komagene Ceyhan",
+"k": "yemek",
+"s": null,
+"p": [
+35.82375,
+37.013298
+],
+"q": 0.98
+},
+{
+"n": "Mehmetçik İlköğretim Okulu",
+"k": "okul",
+"s": "Serdengeçti Bulvarı",
+"p": [
+35.826721,
+37.013317
+],
+"q": 0.97
+},
+{
+"n": "Şehit Hüseyin Birimen Ortaokulu",
+"k": "okul",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.82708,
+37.012981
+],
+"q": 0.96
+},
+{
+"n": "Patim Veteriner Kliniği",
+"k": "market",
+"s": null,
+"p": [
+35.825848,
+37.013016
+],
+"q": 0.86
+},
+{
+"n": "Enjoy kuaför ceyhan",
+"k": "kuafor",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.827141,
+37.012836
+],
+"q": 0.97
+},
+{
+"n": "Bravo Süper Market",
+"k": "market",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.826843,
+37.012863
+],
+"q": 0.95
+},
+{
+"n": "Ceyhan Orhan Ekinci Bulvarı Kardeşler Pastanesi",
+"k": "tatli",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.827217,
+37.012501
+],
+"q": 0.86
+},
+{
+"n": "75. Yil Cumhuriyet Anaokulu",
+"k": null,
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.827507,
+37.012558
+],
+"q": 0.88
+},
+{
+"n": "Hira mühendislik doğalgaz",
+"k": "ev",
+"s": "83. Sokak",
+"p": [
+35.824608,
+37.01247
+],
+"q": 0.98
+},
+{
+"n": "Demiray Gıda",
+"k": "market",
+"s": "85. Sokak",
+"p": [
+35.822445,
+37.012714
+],
+"q": 0.73
+},
+{
+"n": "Alo Süt - Süt Evi",
+"k": null,
+"s": "91. Sokak",
+"p": [
+35.822094,
+37.012714
+],
+"q": 0.69
+},
+{
+"n": "Migros Türkiye",
+"k": "market",
+"s": "Şehitler Bulvarı",
+"p": [
+35.821579,
+37.012524
+],
+"q": 0.65
+},
+{
+"n": "Asil emlak gayrimenkul",
+"k": "emlak",
+"s": null,
+"p": [
+35.82267,
+37.012386
+],
+"q": 0.77
+},
+{
+"n": "Salon Tülay",
+"k": "kuafor",
+"s": null,
+"p": [
+35.822662,
+37.012074
+],
+"q": 0.65
+},
+{
+"n": "Mango Manav",
+"k": null,
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.827511,
+37.012142
+],
+"q": 0.57
+},
+{
+"n": "Ceyhan Ceyhan Adana",
+"k": "market",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.827522,
+37.012196
+],
+"q": 0.8
+},
+{
+"n": "Oses Çiğ Köfte",
+"k": "yemek",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.827488,
+37.012218
+],
+"q": 0.6
+},
+{
+"n": "Ozer Bilgisayar ve Guvenlik Sist.",
+"k": "elektronik",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.827667,
+37.01207
+],
+"q": 0.94
+},
+{
+"n": "Pizza Taxi Adana Ceyhan",
+"k": "yemek",
+"s": null,
+"p": [
+35.827263,
+37.011967
+],
+"q": 0.82
+},
+{
+"n": "01 Servis Doner ve Iskender",
+"k": "kafe",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.828041,
+37.011894
+],
+"q": 0.98
+},
+{
+"n": "Şok",
+"k": "market",
+"s": null,
+"p": [
+35.825981,
+37.011375
+],
+"q": 0.94
+},
+{
+"n": "Ertuğrul Çolak Özel Öğretim Kursu",
+"k": "kurs",
+"s": null,
+"p": [
+35.825779,
+37.01123
+],
+"q": 0.92
+},
+{
+"n": "Fizyoceyhan",
+"k": "saglik",
+"s": "85. Sokak",
+"p": [
+35.82402,
+37.011349
+],
+"q": 0.92
+},
+{
+"n": "Ceydil",
+"k": "kurs",
+"s": null,
+"p": [
+35.823215,
+37.011597
+],
+"q": 0.9
+},
+{
+"n": "Vestel",
+"k": "elektronik",
+"s": null,
+"p": [
+35.82,
+37.009998
+],
+"q": 0.77
+},
+{
+"n": "Volkan usta kebap",
+"k": "yemek",
+"s": "Şehitler Bulvarı",
+"p": [
+35.824013,
+37.010204
+],
+"q": 0.99
+},
+{
+"n": "Fahrettin paşa camii",
+"k": null,
+"s": "69. Sokak",
+"p": [
+35.82085,
+37.010796
+],
+"q": 0.86
+},
+{
+"n": "Kebapçı İbo Ceyhan",
+"k": "yemek",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.830673,
+37.010818
+],
+"q": 0.89
+},
+{
+"n": "Salon emintemocin",
+"k": "kuafor",
+"s": null,
+"p": [
+35.829887,
+37.011139
+],
+"q": 0.95
+},
+{
+"n": "Paşa Kebap",
+"k": "yemek",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.830097,
+37.011219
+],
+"q": 0.83
+},
+{
+"n": "İnci Tekel Shop",
+"k": "market",
+"s": null,
+"p": [
+35.829315,
+37.011318
+],
+"q": 0.74
+},
+{
+"n": "Promil Tekel Bayii",
+"k": "market",
+"s": null,
+"p": [
+35.828762,
+37.011467
+],
+"q": 0.7
+},
+{
+"n": "Yağmur Sanat Merkezi",
+"k": "kurs",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.828636,
+37.011524
+],
+"q": 0.92
+},
+{
+"n": "Alsat Real Estate",
+"k": "emlak",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.828865,
+37.011536
+],
+"q": 0.92
+},
+{
+"n": "Şaşmaz Kokoreç",
+"k": "yemek",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.829659,
+37.011337
+],
+"q": 0.77
+},
+{
+"n": "Çiftlikhat Paçacısı",
+"k": "yemek",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.828495,
+37.01165
+],
+"q": 0.93
+},
+{
+"n": "Bereket Market",
+"k": "market",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.828564,
+37.011684
+],
+"q": 0.8
+},
+{
+"n": "Çamlıbel Malikhanesi",
+"k": null,
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.828342,
+37.01207
+],
+"q": 0.55
+},
+{
+"n": "HS Organizasyon",
+"k": null,
+"s": "112. Sokak",
+"p": [
+35.830952,
+37.011791
+],
+"q": 0.63
+},
+{
+"n": "Ajans Jasmin / Düğün & Davet & Organizasyon",
+"k": null,
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.832008,
+37.012512
+],
+"q": 0.72
+},
+{
+"n": "Cengiz Topel İlkokulu",
+"k": "okul",
+"s": null,
+"p": [
+35.830486,
+37.012772
+],
+"q": 0.94
+},
+{
+"n": "Ceyhan Toros Tarım Anadolu Lisesi",
+"k": "okul",
+"s": null,
+"p": [
+35.831276,
+37.012871
+],
+"q": 0.96
+},
+{
+"n": "Tina Bayan Kuaförü",
+"k": "kuafor",
+"s": null,
+"p": [
+35.819752,
+37.020863
+],
+"q": 0.62
+},
+{
+"n": "Vestel",
+"k": "elektronik",
+"s": null,
+"p": [
+35.819824,
+37.021679
+],
+"q": 0.76
+},
+{
+"n": "Yaşam döner pizza",
+"k": "yemek",
+"s": null,
+"p": [
+35.819881,
+37.021847
+],
+"q": 0.64
+},
+{
+"n": "Konukoğlu baklava",
+"k": "tatli",
+"s": null,
+"p": [
+35.819828,
+37.021927
+],
+"q": 0.59
+},
+{
+"n": "Vakka's Home",
+"k": "ev",
+"s": null,
+"p": [
+35.819523,
+37.022728
+],
+"q": 0.86
+},
+{
+"n": "Burger King",
+"k": "yemek",
+"s": null,
+"p": [
+35.819901,
+37.022202
+],
+"q": 1.0
+},
+{
+"n": "Köfteci Garip Usta",
+"k": "yemek",
+"s": null,
+"p": [
+35.819725,
+37.022667
+],
+"q": 0.84
+},
+{
+"n": "Ceyhan Özel Başaranlar Özel Öğretim Merkezi",
+"k": "kurs",
+"s": null,
+"p": [
+35.819649,
+37.025463
+],
+"q": 0.9
+},
+{
+"n": "Royal Home Gayrimenkul",
+"k": "emlak",
+"s": null,
+"p": [
+35.820107,
+37.023731
+],
+"q": 0.78
+},
+{
+"n": "Mithatpaşa pide fırını",
+"k": "tatli",
+"s": null,
+"p": [
+35.820168,
+37.024578
+],
+"q": 0.75
+},
+{
+"n": "Tuğçe Eczanesi",
+"k": "eczane",
+"s": null,
+"p": [
+35.819942,
+37.024979
+],
+"q": 0.78
+},
+{
+"n": "DeFacto",
+"k": "giyim",
+"s": null,
+"p": [
+35.820187,
+37.022057
+],
+"q": 0.87
+},
+{
+"n": "Kuaför Ilayda Salon",
+"k": "kuafor",
+"s": null,
+"p": [
+35.820324,
+37.021206
+],
+"q": 0.91
+},
+{
+"n": "Ciğköfteci Ömer Usta",
+"k": "yemek",
+"s": null,
+"p": [
+35.820179,
+37.021336
+],
+"q": 0.95
+},
+{
+"n": "Aydınlar Züccaciye",
+"k": "ev",
+"s": null,
+"p": [
+35.82016,
+37.021893
+],
+"q": 0.82
+},
+{
+"n": "Doğan Havlucular",
+"k": "giyim",
+"s": null,
+"p": [
+35.820061,
+37.021992
+],
+"q": 0.96
+},
+{
+"n": "Lipa Tatlı Park",
+"k": "tatli",
+"s": null,
+"p": [
+35.819977,
+37.021687
+],
+"q": 0.94
+},
+{
+"n": "Coıffeur Halis Mutlu",
+"k": "kuafor",
+"s": "613. Sokak",
+"p": [
+35.820034,
+37.020897
+],
+"q": 0.95
+},
+{
+"n": "Yeşil Işık Sürücü Kursu",
+"k": "kurs",
+"s": null,
+"p": [
+35.820221,
+37.020969
+],
+"q": 0.78
+},
+{
+"n": "Ceyhan Venedik Pastanesi",
+"k": "tatli",
+"s": null,
+"p": [
+35.820515,
+37.020988
+],
+"q": 0.98
+},
+{
+"n": "BELLONA Sedef Mobilya Furniture",
+"k": "ev",
+"s": null,
+"p": [
+35.820427,
+37.021614
+],
+"q": 0.77
+},
+{
+"n": "Özel Ceyhan Yeni Final Temel Lisesi",
+"k": "okul",
+"s": null,
+"p": [
+35.820595,
+37.020878
+],
+"q": 0.56
+},
+{
+"n": "Teknoshop - Çeyiz Dünyasi Ceyhan",
+"k": "ev",
+"s": null,
+"p": [
+35.820652,
+37.020905
+],
+"q": 0.9
+},
+{
+"n": "Kuaför Hasan",
+"k": "kuafor",
+"s": null,
+"p": [
+35.820705,
+37.020077
+],
+"q": 0.91
+},
+{
+"n": "Gökbilim Asansörleri",
+"k": "elektronik",
+"s": "Adnan Menderes Bulvarı",
+"p": [
+35.820469,
+37.019497
+],
+"q": 0.94
+},
+{
+"n": "Öncü Kurs ve Etüt Merkezi",
+"k": "kurs",
+"s": "95. Sokak",
+"p": [
+35.820663,
+37.017052
+],
+"q": 0.91
+},
+{
+"n": "Şok",
+"k": "market",
+"s": null,
+"p": [
+35.820667,
+37.017658
+],
+"q": 0.9
+},
+{
+"n": "Ceyhan Adnan Menderes Blv.",
+"k": null,
+"s": "Adnan Menderes Bulvarı",
+"p": [
+35.82032,
+37.019146
+],
+"q": 0.8
+},
+{
+"n": "Cetin Elektrik Dizayn Insaat",
+"k": "ev",
+"s": null,
+"p": [
+35.820126,
+37.019619
+],
+"q": 0.94
+},
+{
+"n": "Diş Hastanesi",
+"k": "saglik",
+"s": null,
+"p": [
+35.820107,
+37.019756
+],
+"q": 0.86
+},
+{
+"n": "Buğlem Sanat Merkezi",
+"k": "kurs",
+"s": null,
+"p": [
+35.820095,
+37.019634
+],
+"q": 0.77
+},
+{
+"n": "Sevil Market A. Ş.",
+"k": "market",
+"s": null,
+"p": [
+35.820019,
+37.015701
+],
+"q": 0.77
+},
+{
+"n": "Ceyhan Karınca",
+"k": null,
+"s": "44. Sokak",
+"p": [
+35.820084,
+37.016346
+],
+"q": 0.98
+},
+{
+"n": "Şahin Halı Yorgan Koltuk Yıkama Merkezi",
+"k": "ev",
+"s": null,
+"p": [
+35.820259,
+37.015759
+],
+"q": 0.89
+},
+{
+"n": "Gökkuşağı Kırtasiye",
+"k": "kirtasiye",
+"s": "Şehitler Bulvarı",
+"p": [
+35.821266,
+37.014477
+],
+"q": 0.77
+},
+{
+"n": "Newlife Sport Center",
+"k": "kurs",
+"s": null,
+"p": [
+35.821033,
+37.017376
+],
+"q": 0.77
+},
+{
+"n": "TEMİZLER MARKET İSTASYON ŞUBESİ",
+"k": "market",
+"s": null,
+"p": [
+35.821011,
+37.017521
+],
+"q": 0.77
+},
+{
+"n": "Gollo Oglu Restaurant",
+"k": "yemek",
+"s": null,
+"p": [
+35.820961,
+37.018547
+],
+"q": 0.7
+},
+{
+"n": "Gollo Oglu Restaurant",
+"k": "yemek",
+"s": null,
+"p": [
+35.820904,
+37.018574
+],
+"q": 0.66
+},
+{
+"n": "Dark tobacco",
+"k": "market",
+"s": null,
+"p": [
+35.820938,
+37.020348
+],
+"q": 0.58
+},
+{
+"n": "No.1 Hair Stüdyo",
+"k": "kuafor",
+"s": null,
+"p": [
+35.820896,
+37.019852
+],
+"q": 0.88
+},
+{
+"n": "Özel Ceyhan Sistem Ağız ve Diş Sağlığı Polikliniği",
+"k": "saglik",
+"s": null,
+"p": [
+35.821152,
+37.020149
+],
+"q": 0.93
+},
+{
+"n": "Hk Döner & Cafe Ceyhan",
+"k": "yemek",
+"s": null,
+"p": [
+35.821175,
+37.020111
+],
+"q": 0.88
+},
+{
+"n": "CEYHAN TALİHA ÖZGÜVEN PAR",
+"k": null,
+"s": "Adnan Menderes Bulvarı",
+"p": [
+35.821392,
+37.019512
+],
+"q": 0.8
+},
+{
+"n": "Ennfess Döner",
+"k": "yemek",
+"s": null,
+"p": [
+35.82132,
+37.019855
+],
+"q": 0.63
+},
+{
+"n": "MİRAY LEZZET DÜNYASI",
+"k": "yemek",
+"s": null,
+"p": [
+35.821423,
+37.020039
+],
+"q": 0.77
+},
+{
+"n": "Fulya Giyim",
+"k": "giyim",
+"s": null,
+"p": [
+35.821365,
+37.01981
+],
+"q": 0.69
+},
+{
+"n": "Jasmine Cafe & Bistro",
+"k": "kafe",
+"s": null,
+"p": [
+35.821335,
+37.019627
+],
+"q": 0.93
+},
+{
+"n": "Kuaför memocan",
+"k": "kuafor",
+"s": null,
+"p": [
+35.821621,
+37.019299
+],
+"q": 0.72
+},
+{
+"n": "Bakü Cafe",
+"k": "kafe",
+"s": "Adnan Menderes Bulvarı",
+"p": [
+35.821518,
+37.019356
+],
+"q": 0.91
+},
+{
+"n": "Ceyhan Ticaret Borsasi Sosyal Bilimler Lisesi",
+"k": "okul",
+"s": null,
+"p": [
+35.821663,
+37.017231
+],
+"q": 0.64
+},
+{
+"n": "Salon Tahir ve Güney Siner",
+"k": "kuafor",
+"s": null,
+"p": [
+35.821922,
+37.018272
+],
+"q": 0.86
+},
+{
+"n": "M Migros",
+"k": "market",
+"s": null,
+"p": [
+35.821751,
+37.018646
+],
+"q": 0.99
+},
+{
+"n": "Bus Stop",
+"k": "yemek",
+"s": "Ebulfeyz Elçibey Caddesi",
+"p": [
+35.821674,
+37.018841
+],
+"q": 0.7
+},
+{
+"n": "Sunpet",
+"k": "akaryakit",
+"s": "Adnan Menderes Bulvarı",
+"p": [
+35.822159,
+37.019588
+],
+"q": 0.85
+},
+{
+"n": "Namık Kemal Ceyhan Adana",
+"k": "market",
+"s": "Şehitler Bulvarı",
+"p": [
+35.822372,
+37.01609
+],
+"q": 0.8
+},
+{
+"n": "eNNa Playstation",
+"k": "kafe",
+"s": null,
+"p": [
+35.821903,
+37.01569
+],
+"q": 0.86
+},
+{
+"n": "Huqabazz Cafe",
+"k": "kafe",
+"s": "Şehitler Bulvarı",
+"p": [
+35.822468,
+37.01524
+],
+"q": 0.91
+},
+{
+"n": "Perla Fırın",
+"k": "tatli",
+"s": "Şehitler Bulvarı",
+"p": [
+35.822495,
+37.014679
+],
+"q": 0.98
+},
+{
+"n": "Mado",
+"k": "kafe",
+"s": "91. Sokak",
+"p": [
+35.822498,
+37.014511
+],
+"q": 0.77
+},
+{
+"n": "Soulmate Coffee",
+"k": "kafe",
+"s": "Şehitler Bulvarı",
+"p": [
+35.822918,
+37.015289
+],
+"q": 0.86
+},
+{
+"n": "Omer Aybak Cigkofte",
+"k": "yemek",
+"s": "Şehitler Bulvarı",
+"p": [
+35.822567,
+37.016003
+],
+"q": 0.81
+},
+{
+"n": "Elisa Estetik ve Güzellik Salonu",
+"k": "kuafor",
+"s": null,
+"p": [
+35.822964,
+37.016521
+],
+"q": 0.65
+},
+{
+"n": "Arf Hair Studio",
+"k": "kuafor",
+"s": null,
+"p": [
+35.822891,
+37.016258
+],
+"q": 0.9
+},
+{
+"n": "Ceyhan Doğru Cevap Eğitim Kurumları",
+"k": "kurs",
+"s": "94. Sokak",
+"p": [
+35.82317,
+37.016991
+],
+"q": 0.94
+},
+{
+"n": "Ömrüm Bici",
+"k": "kafe",
+"s": null,
+"p": [
+35.82338,
+37.015091
+],
+"q": 0.66
+},
+{
+"n": "Tatlıcı Köse",
+"k": "tatli",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.824268,
+37.016613
+],
+"q": 0.93
+},
+{
+"n": "Bulut Prefabrik Ceyhan",
+"k": null,
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.823971,
+37.016979
+],
+"q": 0.68
+},
+{
+"n": "Çiko baby",
+"k": "giyim",
+"s": "Prof. Dr. Kemal Dal Sokak",
+"p": [
+35.823483,
+37.018391
+],
+"q": 0.78
+},
+{
+"n": "Iffetce Kuafor ve Güzellik Salonu",
+"k": "kuafor",
+"s": "Prof. Dr. Kemal Dal Sokak",
+"p": [
+35.823517,
+37.018291
+],
+"q": 0.86
+},
+{
+"n": "Şht. Mustafa Durmaz Parkı",
+"k": null,
+"s": "Şehitler Bulvarı",
+"p": [
+35.823654,
+37.017841
+],
+"q": 0.79
+},
+{
+"n": "Ökdem Çerez Dünyası",
+"k": "kafe",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.823895,
+37.017124
+],
+"q": 0.84
+},
+{
+"n": "Sağlık Eczanesi",
+"k": "eczane",
+"s": "107. Sokak",
+"p": [
+35.824165,
+37.018612
+],
+"q": 0.76
+},
+{
+"n": "Lezgin Chef",
+"k": "yemek",
+"s": "Ebulfeyz Elçibey Caddesi",
+"p": [
+35.824146,
+37.019508
+],
+"q": 0.7
+},
+{
+"n": "Çamlıyol Eczanesi",
+"k": "eczane",
+"s": "Ebulfeyz Elçibey Caddesi",
+"p": [
+35.824108,
+37.019505
+],
+"q": 0.86
+},
+{
+"n": "Sentez Eğitim Kurumları",
+"k": "kurs",
+"s": "Adnan Menderes Bulvarı",
+"p": [
+35.823784,
+37.020233
+],
+"q": 0.98
+},
+{
+"n": "By Faruk Cafe",
+"k": "kafe",
+"s": null,
+"p": [
+35.823624,
+37.019295
+],
+"q": 0.69
+},
+{
+"n": "ÖZEL Ceyhan ÇINAR Hastanesi",
+"k": null,
+"s": "Ebulfeyz Elçibey Caddesi",
+"p": [
+35.823624,
+37.019176
+],
+"q": 0.99
+},
+{
+"n": "Ceyhan Park 322",
+"k": null,
+"s": "Adnan Menderes Bulvarı",
+"p": [
+35.823521,
+37.019924
+],
+"q": 0.95
+},
+{
+"n": "Ceyhan Optik",
+"k": "giyim",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.823082,
+37.018883
+],
+"q": 0.92
+},
+{
+"n": "Ortaköy kumpircisi",
+"k": "kafe",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.82338,
+37.018333
+],
+"q": 0.77
+},
+{
+"n": "Sistem Bilgisayar ve Güvenlik",
+"k": "elektronik",
+"s": "Prof. Dr. Kemal Dal Sokak",
+"p": [
+35.82336,
+37.018326
+],
+"q": 0.93
+},
+{
+"n": "Ceydil",
+"k": "kurs",
+"s": null,
+"p": [
+35.823307,
+37.018173
+],
+"q": 0.67
+},
+{
+"n": "ÇAĞRI Tuhafiye",
+"k": "giyim",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.82304,
+37.018124
+],
+"q": 0.66
+},
+{
+"n": "Sabitoğlu Tavukçuluk",
+"k": "market",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.823044,
+37.017967
+],
+"q": 0.86
+},
+{
+"n": "Dilara Et Market",
+"k": "yemek",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.823097,
+37.017967
+],
+"q": 0.79
+},
+{
+"n": "Nişantaşı Butik",
+"k": "giyim",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.822826,
+37.01862
+],
+"q": 0.9
+},
+{
+"n": "Vodafone",
+"k": "elektronik",
+"s": null,
+"p": [
+35.822803,
+37.018547
+],
+"q": 0.8
+},
+{
+"n": "Kuaför Seyit Kadir",
+"k": "kuafor",
+"s": "Ebulfeyz Elçibey Caddesi",
+"p": [
+35.822788,
+37.018425
+],
+"q": 0.97
+},
+{
+"n": "Ata Organik Cafe",
+"k": "kafe",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.822815,
+37.018452
+],
+"q": 0.77
+},
+{
+"n": "Çağrı Market",
+"k": "market",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.822838,
+37.018173
+],
+"q": 0.63
+},
+{
+"n": "Hayal Bayan Kuaförü",
+"k": "kuafor",
+"s": null,
+"p": [
+35.822926,
+37.017578
+],
+"q": 0.87
+},
+{
+"n": "Ceyhan Kuantum Merkezi",
+"k": null,
+"s": "22. Sokak",
+"p": [
+35.822598,
+37.018089
+],
+"q": 0.77
+},
+{
+"n": "Yaltır Kardeşler Ortaokulu",
+"k": "okul",
+"s": null,
+"p": [
+35.824272,
+37.02161
+],
+"q": 0.76
+},
+{
+"n": "Taşkale Mobilya",
+"k": "ev",
+"s": null,
+"p": [
+35.822502,
+37.024998
+],
+"q": 0.7
+},
+{
+"n": "Imam Hatip Lisesi",
+"k": "okul",
+"s": null,
+"p": [
+35.821365,
+37.021107
+],
+"q": 0.95
+},
+{
+"n": "Saray Pastanesi",
+"k": "tatli",
+"s": null,
+"p": [
+35.821156,
+37.020538
+],
+"q": 0.93
+},
+{
+"n": "Mi'LUX",
+"k": "kafe",
+"s": null,
+"p": [
+35.821159,
+37.020527
+],
+"q": 0.76
+},
+{
+"n": "Yumurtalık'da",
+"k": "kafe",
+"s": null,
+"p": [
+35.820919,
+37.021149
+],
+"q": 0.58
+},
+{
+"n": "Yeşil Cafe",
+"k": "kafe",
+"s": null,
+"p": [
+35.820801,
+37.02071
+],
+"q": 0.77
+},
+{
+"n": "Melike Ulaş Polat Fit and Beauty Studio",
+"k": "kuafor",
+"s": "164. Sokak",
+"p": [
+35.820885,
+37.020939
+],
+"q": 0.89
+},
+{
+"n": "Kaan MobİLya",
+"k": "ev",
+"s": null,
+"p": [
+35.827072,
+37.023834
+],
+"q": 0.75
+},
+{
+"n": "Umut Topal",
+"k": "kurs",
+"s": null,
+"p": [
+35.826744,
+37.025169
+],
+"q": 0.78
+},
+{
+"n": "Ceydil",
+"k": "kurs",
+"s": null,
+"p": [
+35.825054,
+37.020641
+],
+"q": 0.67
+},
+{
+"n": "Buğday Cami",
+"k": null,
+"s": "108. Sokak",
+"p": [
+35.825638,
+37.019287
+],
+"q": 0.96
+},
+{
+"n": "ÇINAR KAYA Turizm",
+"k": null,
+"s": "116. Sokak",
+"p": [
+35.825733,
+37.017372
+],
+"q": 0.67
+},
+{
+"n": "Food Chef",
+"k": "yemek",
+"s": "115. Sokak",
+"p": [
+35.825645,
+37.017578
+],
+"q": 0.98
+},
+{
+"n": "Mozaik Künefe Katmer",
+"k": "tatli",
+"s": "Hasan Cerit Bulvarı",
+"p": [
+35.825264,
+37.017891
+],
+"q": 0.97
+},
+{
+"n": "Serap Aktaş Koşu Parkuru",
+"k": "kurs",
+"s": null,
+"p": [
+35.824467,
+37.020111
+],
+"q": 0.63
+},
+{
+"n": "Şensan Eczanesi",
+"k": "eczane",
+"s": "107. Sokak",
+"p": [
+35.824448,
+37.019146
+],
+"q": 0.86
+},
+{
+"n": "Trend World",
+"k": "kuafor",
+"s": null,
+"p": [
+35.82505,
+37.016666
+],
+"q": 0.72
+},
+{
+"n": "Salon Altın Makas",
+"k": "kuafor",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.82476,
+37.016235
+],
+"q": 0.85
+},
+{
+"n": "Elif Optik",
+"k": "giyim",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.824543,
+37.016628
+],
+"q": 0.81
+},
+{
+"n": "Ceyhan Gönülkahvesi",
+"k": "kafe",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.824478,
+37.016621
+],
+"q": 1.0
+},
+{
+"n": "Çerez Dünyası",
+"k": "tatli",
+"s": null,
+"p": [
+35.824394,
+37.016006
+],
+"q": 0.77
+},
+{
+"n": "SalonAhmet Eren",
+"k": "kuafor",
+"s": null,
+"p": [
+35.824837,
+37.013729
+],
+"q": 0.84
+},
+{
+"n": "Kırmızı Cafe Meshur Yayla Karsambaci",
+"k": "kafe",
+"s": null,
+"p": [
+35.825081,
+37.015026
+],
+"q": 0.66
+},
+{
+"n": "Lunapark",
+"k": null,
+"s": "Serdengeçti Bulvarı",
+"p": [
+35.8251,
+37.014961
+],
+"q": 0.91
+},
+{
+"n": "Ceyhan Dominos Pizza",
+"k": "yemek",
+"s": null,
+"p": [
+35.825138,
+37.013992
+],
+"q": 0.97
+},
+{
+"n": "GO Yakıt",
+"k": null,
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.825508,
+37.014423
+],
+"q": 0.92
+},
+{
+"n": "Laara Restaurant",
+"k": "yemek",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.825459,
+37.014816
+],
+"q": 0.73
+},
+{
+"n": "Ceyhan Kuantum Merkezi",
+"k": null,
+"s": "105. Sokak",
+"p": [
+35.825459,
+37.014816
+],
+"q": 0.57
+},
+{
+"n": "Ceyhan Hedef Güvenlik Sistemleri & Otomasyon",
+"k": "elektronik",
+"s": null,
+"p": [
+35.825459,
+37.014816
+],
+"q": 0.73
+},
+{
+"n": "Brothers Drinks and Tobacco Market",
+"k": "market",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.825401,
+37.015308
+],
+"q": 0.89
+},
+{
+"n": "Best chicken",
+"k": "yemek",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.82531,
+37.015366
+],
+"q": 0.7
+},
+{
+"n": "Konuksever Akvaryum & Petshop",
+"k": "market",
+"s": null,
+"p": [
+35.825256,
+37.015572
+],
+"q": 0.62
+},
+{
+"n": "Bayan KuaFörü GüLeR Ve Halil",
+"k": "kuafor",
+"s": "116. Sokak",
+"p": [
+35.825817,
+37.016804
+],
+"q": 0.91
+},
+{
+"n": "By Bulent Kocaman Erkek Kuaförü",
+"k": "kuafor",
+"s": "Serdengeçti Bulvarı",
+"p": [
+35.825909,
+37.014694
+],
+"q": 0.79
+},
+{
+"n": "Atölye Dört Element",
+"k": "kirtasiye",
+"s": "Serdengeçti Bulvarı",
+"p": [
+35.825848,
+37.01487
+],
+"q": 0.65
+},
+{
+"n": "Damak DÖNer",
+"k": "yemek",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.825809,
+37.014683
+],
+"q": 0.94
+},
+{
+"n": "Osmaniye Ozel Devlet Hastanesi KBB Servisi",
+"k": null,
+"s": "Mehmet Sepetçioğlu Bulvarı",
+"p": [
+35.825699,
+37.014473
+],
+"q": 0.57
+},
+{
+"n": "Nisa Eczanesi",
+"k": "eczane",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.825939,
+37.014439
+],
+"q": 0.81
+},
+{
+"n": "Halkbank",
+"k": "banka",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.82616,
+37.014278
+],
+"q": 0.8
+},
+{
+"n": "Ceyhan Market Cumhuriyet Şubesi",
+"k": "market",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.826168,
+37.014282
+],
+"q": 0.77
+},
+{
+"n": "CEYHAN ŞUBE 1",
+"k": null,
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.826164,
+37.014355
+],
+"q": 0.8
+},
+{
+"n": "Ceyhan Pusula Kırtasiye",
+"k": "kirtasiye",
+"s": "Orhan Ekinci Bulvarı",
+"p": [
+35.826412,
+37.013783
+],
+"q": 0.78
+},
+{
+"n": "Uğur Perde",
+"k": "ev",
+"s": "120. Sokak",
+"p": [
+35.826603,
+37.013927
+],
+"q": 0.82
+},
+{
+"n": "Oasis Gastro",
+"k": "yemek",
+"s": "Hasan Cerit Bulvarı",
+"p": [
+35.826244,
+37.017399
+],
+"q": 0.83
+},
+{
+"n": "Salon İsmail Mutlu",
+"k": "kuafor",
+"s": "Hasan Cerit Bulvarı",
+"p": [
+35.826698,
+37.017647
+],
+"q": 0.97
+},
+{
+"n": "Cemil Meriç Ceyhan Adana",
+"k": "market",
+"s": "Hasan Cerit Bulvarı",
+"p": [
+35.826756,
+37.017349
+],
+"q": 0.8
+},
+{
+"n": "Tarihi Katkı Döner",
+"k": "yemek",
+"s": "Hasan Cerit Bulvarı",
+"p": [
+35.826866,
+37.017326
+],
+"q": 0.87
+},
+{
+"n": "Arı Akademi",
+"k": "kurs",
+"s": "Yavuz Bülent Bakiler Bulvarı",
+"p": [
+35.827328,
+37.017036
+],
+"q": 0.92
+},
+{
+"n": "Yarsuvat Mesleki ve Teknik Anadolu Lisesi",
+"k": "okul",
+"s": null,
+"p": [
+35.827599,
+37.014858
+],
+"q": 0.73
+},
+{
+"n": "Ceyhan Diamonds Beauty Center",
+"k": "kuafor",
+"s": "Yavuz Bülent Bakiler Bulvarı",
+"p": [
+35.827984,
+37.016479
+],
+"q": 0.89
+},
+{
+"n": "Ceyhan Arıcan Karate-Kickboks Spor Klubü",
+"k": "kurs",
+"s": "Hasan Cerit Bulvarı",
+"p": [
+35.828449,
+37.016178
+],
+"q": 0.9
+},
+{
+"n": "Bir Demet Bayan Kuaforu",
+"k": "kuafor",
+"s": null,
+"p": [
+35.829361,
+37.013702
+],
+"q": 0.72
+},
+{
+"n": "Cyhn Güney Osgb",
+"k": null,
+"s": "Şehit Gökmen Göğebakan Sokak",
+"p": [
+35.82954,
+37.019318
+],
+"q": 0.67
+},
+{
+"n": "Gokcem Kasap",
+"k": "tatli",
+"s": "Hasan Cerit Bulvarı",
+"p": [
+35.827942,
+37.01738
+],
+"q": 0.93
+},
+{
+"n": "Tugce Eczanesı",
+"k": "eczane",
+"s": null,
+"p": [
+35.828136,
+37.0229
+],
+"q": 0.59
+},
+{
+"n": "ceyhan medikal",
+"k": "saglik",
+"s": null,
+"p": [
+35.828129,
+37.0229
+],
+"q": 0.8
+},
+{
+"n": "Kasım Garipoğlu Mesleki ve Teknik Anadolu Lisesi",
+"k": "okul",
+"s": null,
+"p": [
+35.829697,
+37.014389
+],
+"q": 0.86
+},
+{
+"n": "Mehmet Sepetçioğlu Ceyhan Adana",
+"k": "market",
+"s": "Cemil Meriç Bulvarı",
+"p": [
+35.830654,
+37.014755
+],
+"q": 0.8
+},
+{
+"n": "Ceyhan Duygu Gündüz Bakımevi",
+"k": null,
+"s": "140. Sokak",
+"p": [
+35.83091,
+37.016628
+],
+"q": 0.73
+},
+{
+"n": "Özel Ceyhan Nefrodost Diyaliz Merkezi",
+"k": "saglik",
+"s": "140. Sokak",
+"p": [
+35.83115,
+37.016739
+],
+"q": 0.92
+},
+{
+"n": "Ceyhan Diyaliz Merkez",
+"k": null,
+"s": "Mehmet Sepetçioğlu Bulvarı",
+"p": [
+35.831104,
+37.015507
+],
+"q": 0.62
+},
+{
+"n": "Özel Yasemin Tıp Merkezi",
+"k": null,
+"s": "Sait Akman Caddesi",
+"p": [
+35.832176,
+37.014469
+],
+"q": 0.6
+},
+{
+"n": "Ceyhan Ekomini Market",
+"k": "market",
+"s": null,
+"p": [
+35.831657,
+37.017006
+],
+"q": 0.66
+},
+{
+"n": "Şok",
+"k": "market",
+"s": "140. Sokak",
+"p": [
+35.83152,
+37.01664
+],
+"q": 0.9
+},
+{
+"n": "Ceyhan İmam Hatip Ortaokulu",
+"k": "okul",
+"s": "Prof. Dr. Kemal Dal Sokak",
+"p": [
+35.831745,
+37.018978
+],
+"q": 0.93
+},
+{
+"n": "CİHO",
+"k": null,
+"s": "Prof. Dr. Kemal Dal Sokak",
+"p": [
+35.832424,
+37.018967
+],
+"q": 0.93
+},
+{
+"n": "Liva Ana Okulu",
+"k": null,
+"s": "148. Sokak",
+"p": [
+35.833668,
+37.019081
+],
+"q": 0.98
+},
+{
+"n": "Atlas Kaktüs Fidancilik",
+"k": "ev",
+"s": "Ebulfeyz Elçibey Caddesi",
+"p": [
+35.838028,
+37.024673
+],
+"q": 0.79
+}
+]

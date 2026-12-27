@@ -12,9 +12,9 @@
 
 ## Kurallar
 - Google Maps / Street View'dan veri veya görüntü çıkarma, ondan model üretme: Google şartları yasaklıyor.
-- Uydurulan ayrıntıyı gerçekmiş gibi sunma. Gerçek olan: yol düzeni, mahalle sınırı, bina izleri (yaklaşık), haritada adı olan yapılar. Tahmin: kat sayısı, renk, cephe, tabela, araç, ağaç, durak, park eşyası, trafik, yaya.
+- Uydurulan ayrıntıyı gerçekmiş gibi sunma. Gerçek olan: yol düzeni, mahalle sınırı, bina izleri (yaklaşık), haritada adı olan yapılar. İşletme ve sokak adları açık kayıtlardan. Tahmin: kat sayısı, renk, cephe, tabela tasarımı, araç, ağaç, durak, park eşyası, trafik, yaya.
 - Sahibinin kendi çektiği fotoğraflar kullanılabilir; yüz ve plaka koyma, ev/kişi bilgisi ekleme (depo herkese açık olabilir).
-- Atıf satırını (OSM, Microsoft) koru.
+- Atıf satırını (OSM, Microsoft, Overture) koru.
 
 ## Dosyalar
 | Yol | İçerik |
@@ -23,6 +23,9 @@
 | `src/harita_hazirla.py` | OSM + bina izlerini `build/map.json`'a çevirir; yola taşan binaları kaydırır/çıkarır |
 | `data/harita.osm` | OpenStreetMap verisi (Overpass, 27.12.2026) |
 | `data/binalar_microsoft.json` | Microsoft bina izleri (13.08.2026 sürümü; yükseklik yok) |
+| `data/mekanlar.json` | Gerçek işletmeler: ad `n`, tür `k`, sokak `s`, konum `p` (Overture Maps, 16.12.2026). Kapanan/yanlış olanı buradan sil ya da düzelt |
+| `data/sokak_adlari.json` | OSM yol no → sokak adı (işletme adreslerinden çıkarıldı) |
+| `tools/mekan_indir.py`, `tools/mekan_hazirla.py` | İşletmeleri yeniden indirir / süzer (duckdb gerekir). Telefon, e-posta, kişi bilgisi alma |
 | `tools/bina_indir.py` | Bina izlerini yeniden indirir |
 | `tools/test.js` | Başsız tarayıcı testi ve ekran görüntüleri |
 | `dist/index.html` | Derlenmiş oyun. Elle düzenleme; `build.py` üretir |

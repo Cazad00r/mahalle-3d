@@ -25,12 +25,12 @@ button[aria-pressed=true]{background:#d9822b}
 <div class="p" id="bar">Saat <input id="time" type="range" min="6" max="22" step=".25" value="10" aria-label="Saat"><span id="clock">10:00</span>
 <button id="fly" aria-pressed="false">Uç (F)</button><button id="hq" aria-pressed="true">Yüksek kalite (G)</button><button id="snd" aria-pressed="true">Ses (N)</button><button id="help">Tuşlar</button></div>
 <canvas id="map" aria-label="Harita, tıklayınca ışınlanır"></canvas>
-<div id="cred">© OpenStreetMap katkıcıları · Bina izleri: Microsoft (ODbL)</div>
+<div id="cred">© OpenStreetMap katkıcıları · Bina izleri: Microsoft (ODbL) · İşletmeler: Overture Maps Foundation</div>
 <div id="start"><div><b style="font-size:22px">Cumhuriyet Mahallesi</b><br>
 <b>W A S D</b> yürü · <b>Shift</b> koş · <b>Boşluk</b> zıpla<br>
 <b>Fare</b> bak (Esc ile bırak) · <b>Ok tuşları</b> dön<br>
 <b>F</b> uç (Boşluk yüksel, C alçal) · <b>M</b> büyük harita · <b>N</b> ses<br>
-<small>Bina yerleri ve taban şekilleri haritadan; kat, renk ve cephe ayrıntıları çoğunlukla tahmindir.</small><br>
+<small>Bina yerleri ve taban şekilleri haritadan; dükkân ve sokak adları açık kayıtlardan; kat, renk ve cephe ayrıntıları çoğunlukla tahmindir.</small><br>
 <button id="go">Gezmeye başla</button></div></div>
 <script type="module">
 import * as T from 'three';
@@ -119,10 +119,11 @@ MT.fol.onBeforeCompile=s=>{sway(s);s.fragmentShader=s.fragmentShader.replace('#i
 const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=4;MT.frond=std({map:t,alphaTest:.4,side:T.DoubleSide});MT.frond.onBeforeCompile=sway;MT.frond.customProgramCacheKey=()=>'frond';
 const f=new T.PlaneGeometry(1,3,2,7).rotateX(-Math.PI/2).rotateY(Math.PI).translate(0,0,1.5),P=f.attributes.position;for(let i=0;i<P.count;i++){const z=P.getZ(i);P.setY(i,z*.35-z*z*.21-Math.abs(P.getX(i))*.35)}f.computeVertexNormals();G.frond=f}
 // vitrinler: raf, ürün, tezgâh, kapı (5 çeşit)
-const shopMats=[0,1,2,3,4].map(v=>{const c=document.createElement('canvas');c.width=512;c.height=300;const g=c.getContext('2d');const gr=g.createLinearGradient(0,0,0,300);gr.addColorStop(0,'#e9dcc0');gr.addColorStop(1,'#8a7a62');g.fillStyle=gr;g.fillRect(0,0,512,300);g.fillStyle='#fffbe8';for(let x=30;x<500;x+=120)g.fillRect(x,14,70,8);
-const P=[['#c0392b','#e8b923','#2e7d4f','#2c6fa8','#f2f2f2','#e07b2a'],['#d9c9a5','#b98a4e','#8a5a2c','#f0e0bf'],['#4caf50','#e53935','#fdd835','#fb8c00','#7cb342'],['#2b2f36','#c9ced4','#7a2f3a','#3a5a7a','#efefef'],['#f4a6b7','#ffffff','#8fc1d9','#e9d8f2','#c9a15a']][v];
-for(let y=60;y<230;y+=44){g.fillStyle='#5b4a38';g.fillRect(12,y+32,370,5);for(let x=16;x<374;){const w=8+rnd()*18,h=14+rnd()*16;g.fillStyle=pick(P);g.fillRect(x,y+32-h,w-2,h);x+=w}}
-g.fillStyle='#4d3f31';g.fillRect(12,236,370,64);g.fillStyle='#6e5a44';g.fillRect(12,232,370,8);g.fillStyle='rgba(20,28,34,.55)';g.fillRect(400,34,98,266);g.fillStyle='#d8d8d8';g.fillRect(408,150,6,50);g.strokeStyle='#23282c';g.lineWidth=9;g.strokeRect(4,4,504,300);g.strokeRect(396,30,106,280);g.beginPath();g.moveTo(200,0);g.lineTo(200,300);g.stroke();
+const shopMats=[0,1,2,3,4,5].map(v=>{const c=document.createElement('canvas');c.width=512;c.height=300;const g=c.getContext('2d');const gr=g.createLinearGradient(0,0,0,300);gr.addColorStop(0,'#e9dcc0');gr.addColorStop(1,'#8a7a62');g.fillStyle=gr;g.fillRect(0,0,512,300);g.fillStyle='#fffbe8';for(let x=30;x<500;x+=120)g.fillRect(x,14,70,8);
+const P=[['#c0392b','#e8b923','#2e7d4f','#2c6fa8','#f2f2f2','#e07b2a'],['#d9c9a5','#b98a4e','#8a5a2c','#f0e0bf'],['#4caf50','#e53935','#fdd835','#fb8c00','#7cb342'],['#2b2f36','#c9ced4','#7a2f3a','#3a5a7a','#efefef'],['#f4a6b7','#ffffff','#8fc1d9','#e9d8f2','#c9a15a'],['#fff']][v];
+if(v===5){g.fillStyle='#dfe5e8';g.fillRect(0,0,512,300);g.fillStyle='#fff';for(let x=30;x<500;x+=120)g.fillRect(x,14,70,8);g.fillStyle='#b9c4ca';g.fillRect(0,215,512,85);g.fillStyle='#8a6a48';g.fillRect(40,170,150,12);g.fillRect(230,170,140,12);g.fillStyle='#6e5236';g.fillRect(48,182,134,60);g.fillRect(238,182,124,60);g.fillStyle='#22282d';g.fillRect(90,135,50,32);g.fillRect(280,135,46,32);g.fillStyle='#34566e';g.fillRect(100,190,40,70);g.fillRect(290,192,38,68);g.fillStyle='#4e7f4a';g.beginPath();g.arc(205,190,20,0,7);g.fill();g.fillStyle='#9fb4c0';g.fillRect(60,60,90,50);g.fillRect(250,55,70,55)}
+else for(let y=60;y<230;y+=44){g.fillStyle='#5b4a38';g.fillRect(12,y+32,370,5);for(let x=16;x<374;){const w=8+rnd()*18,h=14+rnd()*16;g.fillStyle=pick(P);g.fillRect(x,y+32-h,w-2,h);x+=w}}
+if(v<5){g.fillStyle='#4d3f31';g.fillRect(12,236,370,64);g.fillStyle='#6e5a44';g.fillRect(12,232,370,8)}g.fillStyle='rgba(20,28,34,.55)';g.fillRect(400,34,98,266);g.fillStyle='#d8d8d8';g.fillRect(408,150,6,50);g.strokeStyle='#23282c';g.lineWidth=9;g.strokeRect(4,4,504,300);g.strokeRect(396,30,106,280);g.beginPath();g.moveTo(200,0);g.lineTo(200,300);g.stroke();
 g.fillStyle='rgba(255,255,255,.13)';for(const x of[60,250,430]){g.beginPath();g.moveTo(x,300);g.lineTo(x+90,0);g.lineTo(x+130,0);g.lineTo(x+40,300);g.fill()}
 const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;const m=std({map:t,emissiveMap:t,emissive:0xffffff,emissiveIntensity:.18,roughness:.12,metalness:.05});MT['shop'+v]=m;return m});
 const stripe=(()=>{const c=document.createElement('canvas');c.width=c.height=64;const g=c.getContext('2d');for(let i=0;i<8;i++){g.fillStyle=i%2?'#fff':'#777';g.fillRect(i*8,0,8,64)}const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;return t})();MT.awn=std({map:stripe,side:T.DoubleSide});
@@ -134,18 +135,17 @@ const bh=hash(),solids=[];
 const WALL=[0xf6f0e2,0xf4ead6,0xefe9df,0xf2d9c2,0xe9dcc6,0xf3e3b8,0xdfe5df,0xdce3e8,0xf7f4ec,0xe8cdb8,0xe3dccd,0xf0c9ae];
 const roofSheet=vary(std({map:TX.roof,normalMap:NM.roof,vertexColors:true,side:T.DoubleSide}),.4),tileMat=std({map:TX.tile,normalMap:NM.tile,side:T.DoubleSide});
 const skin=k=>std({map:TX[k],normalMap:NM[k],vertexColors:true,side:T.DoubleSide});
-const MATS={wall:grime(vary(skin('plaster'),.12)),brick:grime(vary(skin('brick'),.25)),stone:grime(vary(skin('stone'),.15)),panel:grime(vary(skin('panel'),.1)),roof:roofSheet,tile:tileMat};
+const MATS={pave:std({map:TX.walk,normalMap:NM.walk,vertexColors:true,side:T.DoubleSide}),wall:grime(vary(skin('plaster'),.12)),brick:grime(vary(skin('brick'),.25)),stone:grime(vary(skin('stone'),.15)),panel:grime(vary(skin('panel'),.1)),roof:roofSheet,tile:tileMat};
 function quad(c,kind,pts,uv,col){const l=c.geo[kind]||(c.geo[kind]={p:[],u:[],c:[]});const k=new T.Color(col);for(let i=0;i<pts.length;i++){l.p.push(...pts[i]);l.u.push(...uv[i]);l.c.push(k.r,k.g,k.b)}}
 const wallQ=(c,a,b,y0,y1,col,kind='wall')=>{const u=Math.hypot(b[0]-a[0],b[1]-a[1]);quad(c,kind,[[a[0],y0,a[1]],[b[0],y0,b[1]],[b[0],y1,b[1]],[a[0],y0,a[1]],[b[0],y1,b[1]],[a[0],y1,a[1]]],[[0,y0],[u,y0],[u,y1],[0,y0],[u,y1],[0,y1]],col)};
 const signs=[];
-const SHOPS=['MARKET','BERBER','FIRIN','KASAP','TERZİ','MANAV','KIRTASİYE','ÇAY OCAĞI','BAKKAL','KUAFÖR','ELEKTRİK','NALBUR'];
 function sign(text,x,y,z,ry,w,h,bg){signs.push({text,x,y,z,ry,w,h,bg})}
 for(const b of M.b){let p=b.p;if(p.length<3)continue;
 let ar=0;for(let i=0;i<p.length;i++){const a=p[i],q=p[(i+1)%p.length];ar+=a[0]*q[1]-q[0]*a[1]}if(ar<0)p=p.slice().reverse();const area=Math.abs(ar/2);
 const cx=p.reduce((s,v)=>s+v[0],0)/p.length,cz=p.reduce((s,v)=>s+v[1],0)/p.length,c=chunk(cx,cz);
 const rad=Math.max(...p.map(v=>Math.hypot(v[0]-cx,v[1]-cz)));
 let fl=b.l||(area<55?1:area<120?1+Math.floor(rnd()*3):2+Math.floor(rnd()*4));
-if(b.k==='mosque')fl=2;if(b.k==='hospital')fl=5;if(b.k==='sports')fl=3;if(b.k==='culture')fl=3;
+if(b.k==='okul')fl=3;if(b.k==='mosque')fl=2;if(b.k==='hospital')fl=b.l||5;if(b.k==='sports')fl=3;if(b.k==='culture')fl=3;
 const FH=3.05,h=fl*FH,col=b.k==='hospital'?0xf7f7f4:b.k==='mosque'?0xede4cc:b.k==='sports'?0xc4ced6:b.k==='culture'?0xb9775a:pick(WALL);
 const trim=b.k?0xffffff:pick([0xffffff,0xe8e2d4,0x9a6b4a,0x8d98a3]),frame=pick([0xffffff,0xffffff,0x5a3d2b,0x3a3f45]);
 const style=b.k?(b.k==='culture'?'brick':b.k==='hospital'?'panel':'wall'):pick(['wall','wall','wall','wall','wall','wall','wall','wall','brick','panel']);
@@ -155,7 +155,7 @@ const o={p,cx,cz,h,n:b.n};solids.push(o);const xs=p.map(v=>v[0]),zs=p.map(v=>v[1
 let front=-1,fd=30,ws=[];
 for(let i=0;i<p.length;i++){const a=p[i],q=p[(i+1)%p.length],dx=q[0]-a[0],dz=q[1]-a[1],L=Math.hypot(dx,dz);const nx=dz/L,nz=-dx/L,mx=(a[0]+q[0])/2,mz=(a[1]+q[1])/2;
 ws.push({a,q,L,nx,nz,mx,mz,ux:dx/L,uz:dz/L});if(L>3.5){const d=roadDist(mx+nx*2,mz+nz*2)[0];if(d<fd){fd=d;front=i}}}
-const shop=!b.k&&front>=0&&fd<5&&fl>1&&rnd()<(['tertiary','secondary'].includes(roadDist(ws[front].mx+ws[front].nx*2,ws[front].mz+ws[front].nz*2)[1]?.t)?.85:.3)&&ws[front].L>5;
+const shops=b.s||{};if(b.s&&fl<2&&area>60)fl=2;
 ws.forEach((w,i)=>{const{a,q,L,nx,nz,mx,mz,ux,uz}=w,ry=Math.atan2(nx,nz);
 const sk=sideBrick&&i!==front&&i%2?'brick':style,sc=sk==='brick'&&!b.k?0xffffff:col;
 if(base_){wallQ(c,a,q,0,FH,0xffffff,'stone');wallQ(c,a,q,FH,h,sc,sk)}else wallQ(c,a,q,0,h,sc,sk);wallQ(c,a,q,h,h+.8,sc,sk);
@@ -169,7 +169,7 @@ if(bay){const B=(t,o)=>[a[0]+ux*t+nx*o,a[1]+uz*t+nz*o],e0=L/2-bw0/2,e1=L/2+bw0/2
 const balc=!bay&&!b.k&&i===front&&fl>1&&rnd()<.9,bi=Math.floor(rnd()*n);
 for(let f=0;f<fl;f++){const y=f*FH+1.65;
  for(let j=0;j<n;j++){const t=(j+.5)*step;const inB=bay&&f>0&&j>0&&j<n-1,at=(t_,y_,o_,...q)=>at0(t_,y_,o_+(inB?1.1:0),...q);
-  if(f===0&&shop&&i===front)continue;
+  if(f===0&&shops[i])continue;
   if(f===0&&i===front&&j===Math.floor(n/2)){at(t,1.15,.04,'box','paint',1.35,2.35,.1,frame,true);at(t,1.1,.1,'box','metal',1.05,2.15,.04,pick([0x6b4a32,0x34495e,0x7b241c,0x555555]),true);at(t,2.6,.35,'box','paint',1.9,.1,.8,trim,true);at(t,.06,.4,'box','paint',1.7,.14,.8,0x9a948a,true);continue}
   const bal=balc&&f>0&&(j===bi||j===bi+1),ww=b.k==='sports'?2:1.25,wh=bal?2.2:b.k==='mosque'?2:1.4,wy=bal?f*FH+1.15:y;
   at(t,wy,.045,'box','paint',ww+.16,wh+.16,.09,frame,true);
@@ -184,13 +184,17 @@ for(let f=0;f<fl;f++){const y=f*FH+1.65;
   at(t,yf+1.05,1.17,'box','metal',bw,.06,.08,0x444a52,true);for(const e of[-1,1])at(t+e*bw/2,yf+1.05,.6,'box','metal',.06,.06,1.2,0x444a52,true);
   if(rnd()<.35){const cw=Math.min(bw-.4,2.6);for(let q=0;q<cw/.42;q++)at(t-cw/2+q*.42+.2,yf+.72-rnd()*.08,1.3,'box','paint',.34,.5+rnd()*.25,.02,pick([0xffffff,0xf0f0f0,0x3d6fa5,0xc0453f,0xe8c33c,0x4d7a52,0x2f3440,0xe59ab0]),true)}
   if(rnd()<.3)at(t-bw*.3,yf+.28,.9,'leaf','leaf',.22,.25,.22,0x4e8a3a,true)}}
-if(shop&&i===front){const N=Math.max(1,Math.round((L-.4)/5)),W_=(L-.4)/N;
-for(let k=0;k<N;k++){const t=.2+(k+.5)*W_,colS=pick([0xc0392b,0x1f618d,0x196f3d,0xc9770e,0x6c3483,0x20262c,0xb03060]),name=pick(SHOPS),v={MANAV:2,FIRIN:1,BERBER:3,'KUAFÖR':4,'TERZİ':4,'ELEKTRİK':3,NALBUR:3,'ÇAY OCAĞI':1}[name]??0,w_=W_-.35;
-if(rnd()<.14){at(t,1.2,.07,'box','metal',w_,2.4,.06,0x9aa1a6,true);for(let y=.2;y<2.4;y+=.2)at(t,y,.11,'box','metal',w_,.03,.02,0x767d82,true)}
-else{at(t,1.2,.13,'plane','shop'+v,w_,2.4,1,0xffffff,false);if(rnd()<.75)put('plane','awn',a[0]+ux*t+nx*.75,2.38,a[1]+uz*t+nz*.75,w_,1.45,1,ry,colS,true,-1.2)}
-at(t,2.76,.16,'box','paint',W_-.12,.56,.3,colS,true);sign(name,a[0]+ux*t+nx*.33,2.76,a[1]+uz*t+nz*.33,ry,Math.min(3.6,W_-.4),.46,'#'+colS.toString(16).padStart(6,'0'));
-const od=fd>2.2?1:0;if(od&&name==='MANAV')for(let q=0;q<4;q++){at(t-1.2+q*.7,.45,.75,'box','paint',.62,.5,.6,0x9b7446,true);at(t-1.2+q*.7,.72,.75,'leaf','leaf',.3,.14,.28,[0xe53935,0xfb8c00,0x558b2f,0xfdd835][q],true)}
-else if(od&&(name==='ÇAY OCAĞI'||name==='FIRIN'))for(const q of[-.9,.9]){at(t+q,.42,1,'cyl','paint',.6,.05,.6,0xb5803f,true);at(t+q,.2,1,'cyl','metal',.07,.42,.07,0x444444,true);for(const e of[-.5,.5])at(t+q+e,.24,1,'box','paint',.3,.45,.3,0x8a5a34,true)}}}
+if(shops[i]){const D_=Math.min(14,roadDist(mx+nx*.5,mz+nz*.5)[0]-1.1);if(D_>.6){const e0=[a[0]-ux*.8,a[1]-uz*.8],e1=[q[0]+ux*.8,q[1]+uz*.8],Y=.075,Q=[[e0[0],Y,e0[1]],[e1[0],Y,e1[1]],[e1[0]+nx*D_,Y,e1[1]+nz*D_],[e0[0]+nx*D_,Y,e0[1]+nz*D_]];quad(c,'pave',[Q[0],Q[2],Q[1],Q[0],Q[3],Q[2]],[Q[0],Q[2],Q[1],Q[0],Q[3],Q[2]].map(v=>[v[0],v[2]]),0xe6e0d4)}
+const list=shops[i],N=Math.max(list.length,Math.round((L-.4)/4.8),1),W_=(L-.4)/N,slot=Array(N).fill(null);
+for(const s of list){let k=Math.min(N-1,Math.max(0,Math.floor(s[0]*N)));for(let d=0;d<N;d++){if(!slot[k+d]&&k+d<N){slot[k+d]=s;break}if(k-d>=0&&!slot[k-d]){slot[k-d]=s;break}}}
+for(let k=0;k<N;k++){const t=.2+(k+.5)*W_,s=slot[k],kind=s?.[2],h_=s?[...s[1]].reduce((a,q)=>(a*31+q.charCodeAt(0))%9973,7):0,colS=!s?0x9a9a96:kind==='eczane'?0xb3202c:kind==='banka'?0x14508c:[0xc0392b,0x1f618d,0x196f3d,0xc9770e,0x6c3483,0x20262c,0xa8324f,0x0e6b72][h_%8],v={eczane:4,kuafor:4,giyim:4,ev:4,market:0,kirtasiye:0,yemek:1,tatli:1,kafe:1,elektronik:3,banka:5,kurs:5,emlak:5,saglik:5}[kind]??5,w_=W_-.35;
+if(!s&&rnd()<.5){at(t,1.2,.07,'box','metal',w_,2.4,.06,0x9aa1a6,true);for(let y=.2;y<2.4;y+=.2)at(t,y,.11,'box','metal',w_,.03,.02,0x767d82,true)}
+else{at(t,1.2,.13,'plane','shop'+v,w_,2.4,1,0xffffff,false);if(s&&!['banka','kurs','saglik','eczane'].includes(kind)&&h_%10<7)put('plane','awn',a[0]+ux*t+nx*.75,2.38,a[1]+uz*t+nz*.75,w_,1.45,1,ry,colS,true,-1.2)}
+at(t,2.76,.16,'box','paint',W_-.12,.56,.3,colS,true);if(!s)continue;
+sign(s[1],a[0]+ux*t+nx*.33,2.76,a[1]+uz*t+nz*.33,ry,W_-.3,.48,'#'+colS.toString(16).padStart(6,'0'));
+if(kind==='eczane'){at(t+W_*.42,3.5,.45,'box','paint',.08,.8,.8,0xb3202c,true);const x=a[0]+ux*(t+W_*.42)+nx*.45,z=a[1]+uz*(t+W_*.42)+nz*.45;for(const e of[-1,1])sign('E',x+ux*.06*e,3.5,z+uz*.06*e,ry+Math.PI/2*e,.7,.7,'#c8202c')}
+const od=fd>1.6;if(od&&kind==='market')for(let q=0;q<3;q++){at(t-1+q*.7,.45,.75,'box','paint',.62,.5,.6,0x9b7446,true);at(t-1+q*.7,.72,.75,'leaf','leaf',.3,.14,.28,[0xe53935,0xfb8c00,0x558b2f][q],true)}
+else if(od&&['kafe','yemek','tatli'].includes(kind))for(const q of[-.9,.9]){at(t+q,.72,1.1,'cyl','paint',.65,.05,.65,0xb5803f,true);at(t+q,.36,1.1,'cyl','metal',.07,.72,.07,0x444444,true);for(const e of[-.5,.5]){at(t+q+e,.42,1.1,'box','paint',.36,.05,.36,0x8a5a34,true);at(t+q+e*1.3,.7,1.1,'box','paint',.04,.55,.36,0x8a5a34,true);at(t+q+e,.2,1.1,'box','paint',.3,.4,.05,0x4a3a2a,true)}}}}
 if(rnd()<.35&&L>3)at(.18,h/2,.09,'cyl','metal',.11,h,.11,0x777d82,true);
 });
 // bahçe duvarı ve demir parmaklık
@@ -216,7 +220,7 @@ else{
 if(!b.k&&p.length<=8&&area>95&&fl>2&&rnd()<.35){const q=p.map(v=>[cx+(v[0]-cx)*.7,cz+(v[1]-cz)*.7]),H=h+2.8;for(let i=0;i<q.length;i++){const a=q[i],e=q[(i+1)%q.length],L=Math.hypot(e[0]-a[0],e[1]-a[1]);wallQ(c,a,e,h,H,col);const nx=(e[1]-a[1])/L,nz=-(e[0]-a[0])/L,ry=Math.atan2(nx,nz);for(let k=0;k<Math.floor(L/2.8);k++){const t=(k+.5)/Math.floor(L/2.8),x=a[0]+(e[0]-a[0])*t,z=a[1]+(e[1]-a[1])*t;put('box','paint',x+nx*.04,h+1.45,z+nz*.04,1.4,1.5,.08,ry,frame,true);put('plane',rnd()<.3?'lit':'glass',x+nx*.09,h+1.45,z+nz*.09,1.25,1.35,1,ry,0xffffff,false)}}
 for(const t of T.ShapeUtils.triangulateShape(q.map(v=>new T.Vector2(v[0],v[1])),[]))quad(c,'roof',t.map(i=>[q[i][0],H,q[i][1]]),t.map(i=>q[i]),roofCol)}
 else if(!b.k&&area>90&&fl>1&&rnd()<.3){const s=spot();if(s&&[[1.6,1.6],[-1.6,1.6],[1.6,-1.6],[-1.6,-1.6]].every(e=>inside(s[0]+e[0],s[1]+e[1],p))){for(const e of[[1.4,1.4],[-1.4,1.4],[1.4,-1.4],[-1.4,-1.4]])put('box','paint',s[0]+e[0],h+1.15,s[1]+e[1],.1,2.3,.1,0,0x6b4a32,true);put('box','paint',s[0],h+2.35,s[1],3.3,.08,3.3,0,pick([0x9c3b2c,0x7b5a3c,0x3f6b4d]),true)}}
-if(b.n&&front>=0){const w=ws[front];sign(b.n,w.mx+w.nx*.25,Math.min(h-.5,b.k==='mosque'?4.6:5.2),w.mz+w.nz*.25,Math.atan2(w.nx,w.nz),Math.min(10,w.L*.9),1,b.k==='hospital'?'#b03a2e':'#1d5c42')}
+if(b.n&&front>=0){const w=ws[front];sign(b.n,w.mx+w.nx*.25,Math.min(h-.5,b.k==='mosque'?4.6:5.2),w.mz+w.nz*.25,Math.atan2(w.nx,w.nz),Math.min(10,w.L*.9),1,b.k==='hospital'?'#b03a2e':b.k==='okul'?'#8c1d1d':'#1d5c42')}
 }
 const blockedAt=(x,z)=>{for(const s of bh.get(x,z))if(inside(x,z,s.p))return true;return false};
 // yerin düzlemleri
@@ -274,7 +278,7 @@ ribbon(M.rail,5,.04,rm({color:0x7d7265},-3));
 for(const r of M.rail)for(let k=1;k<r.length;k++){const a=r[k-1],b=r[k],dx=b[0]-a[0],dz=b[1]-a[1],l=Math.hypot(dx,dz),ry=Math.atan2(dx,dz),nx=dz/l,nz=-dx/l;
 for(let d=0;d<l;d+=.8)put('box','paint',a[0]+dx*d/l,.09,a[1]+dz*d/l,2.6,.1,.3,ry,0x5b4636,true);for(const e of[-.72,.72])put('box','metal',(a[0]+b[0])/2+nx*e,.2,(a[1]+b[1])/2+nz*e,.08,.14,l,ry,0x8a8f94,false)}
 // mahalle sınırı
-ribbon([hp],.5,.075,new T.MeshBasicMaterial({color:0xff8c1a,transparent:true,opacity:.75,side:T.DoubleSide}),false);
+// (3D sahnede çizilmez; mini haritada görünür)
 // ağaç, palmiye, direk, lamba, araç
 const free=(x,z,m=1)=>{if(roadDist(x,z)[0]<m)return false;for(const s of bh.get(x,z)){if(inside(x,z,s.p))return false;for(let i=0;i<s.p.length;i++)if(dseg(x,z,s.p[i],s.p[(i+1)%s.p.length])<m)return false}return true};
 const trunks=[];
@@ -339,6 +343,9 @@ for(let i=0;i<p.length;i++){const a=p[i],b=p[(i+1)%p.length],n=Math.max(1,Math.r
 k.set(pick([0xbdb6aa,0xa9a49b,0xb07a5f]));for(const q of T.ShapeUtils.triangulateShape(p.map(v=>new T.Vector2(v[0],v[1])),[]))push(rf,q.map(i=>[p[i][0],h,p[i][1]]),[[0,0],[0,0],[0,0]])}
 for(const[l,map]of[[wl,t],[rf,null]]){const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(l.p,3));g.setAttribute('uv',new T.Float32BufferAttribute(l.u,2));g.setAttribute('color',new T.Float32BufferAttribute(l.c,3));g.computeVertexNormals();S.add(new T.Mesh(g,std({map,vertexColors:true,side:T.DoubleSide})))}
 for(const w of[6.5,9])ribbon(M.cevre_yol.filter(r=>r.w===w).map(r=>r.p),w,.01,mAsph)}
+// sokak adı levhaları
+{const pl=[];for(const r of M.roads){if(!r.n||soft.includes(r.t))continue;const w=WID[r.t]||5;for(let k=2;k<r.p.length-1;k+=6){const a=r.p[k],b=r.p[k+1],dx=b[0]-a[0],dz=b[1]-a[1],l=Math.hypot(dx,dz)||1,ux=dx/l,uz=dz/l;if(pl.some(q=>q[2]===r.n&&Math.hypot(q[0]-a[0],q[1]-a[1])<85))continue;
+for(const s of[1,-1]){const x=a[0]-uz*s*(w/2+.55),z=a[1]+ux*s*(w/2+.55);if(!free(x,z,.2))continue;pl.push([a[0],a[1],r.n]);trunks.push([x,z]);put('cyl','metal',x,1.4,z,.07,2.8,.07,0,0x8d9499,false);const ry=Math.atan2(-uz*s,ux*s)+Math.PI;for(const e of[0,Math.PI]){const q=ry+e;sign(r.n,x+Math.sin(q)*.05,2.55,z+Math.cos(q)*.05,q,1.5,.34,'#164a9c');sign('CUMHURİYET MAH.',x+Math.sin(q)*.05,2.28,z+Math.cos(q)*.05,q,1.5,.18,'#a51d24')}break}}}}
 // yığınları sahneye kur
 const col_=new T.Color(),fols=[];
 for(const c of chunks.values()){
