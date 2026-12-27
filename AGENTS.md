@@ -1,0 +1,40 @@
+# Projeyi devralan yapay zeka için talimatlar
+
+## Proje sahibiyle çalışma
+- Türkçe yaz, kısa ve sade anlat.
+- Her değişiklikten sonra `DURUM.md` güncellenmeli.
+
+## Proje sahibinin istekleri
+1. Haritadaki her şeyi güzel ve ayrıntılı 3D tasarla; birebir ölçek. **Önce gezilebilir evren**, oyun mekanikleri sonra.
+2. Şimdilik **yalnızca Cumhuriyet Mahallesi**. Diğer mahalleler sonra, aşama aşama.
+3. Şimdilik **bilgisayar sürümü**.
+4. Motor seçimi serbest bırakıldı; Three.js seçildi (kurulumsuz, tarayıcıda test edilebilir). Godot ancak sahibi isterse.
+
+## Kurallar
+- Google Maps / Street View'dan veri veya görüntü çıkarma, ondan model üretme: Google şartları yasaklıyor.
+- Uydurulan ayrıntıyı gerçekmiş gibi sunma. Gerçek olan: yol düzeni, mahalle sınırı, bina izleri (yaklaşık), haritada adı olan yapılar. Tahmin: kat sayısı, renk, cephe, tabela, araç, ağaç, durak, park eşyası, trafik, yaya.
+- Sahibinin kendi çektiği fotoğraflar kullanılabilir; yüz ve plaka koyma, ev/kişi bilgisi ekleme (depo herkese açık olabilir).
+- Atıf satırını (OSM, Microsoft) koru.
+
+## Dosyalar
+| Yol | İçerik |
+|---|---|
+| `src/oyun.html` | Oyunun tüm kodu (şablon; `__MAP__` yerine veri konur). **Düzenlenecek dosya bu.** |
+| `src/harita_hazirla.py` | OSM + bina izlerini `build/map.json`'a çevirir; yola taşan binaları kaydırır/çıkarır |
+| `data/harita.osm` | OpenStreetMap verisi (Overpass, 27.12.2026) |
+| `data/binalar_microsoft.json` | Microsoft bina izleri (13.08.2026 sürümü; yükseklik yok) |
+| `tools/bina_indir.py` | Bina izlerini yeniden indirir |
+| `tools/test.js` | Başsız tarayıcı testi ve ekran görüntüleri |
+| `dist/index.html` | Derlenmiş oyun. Elle düzenleme; `build.py` üretir |
+
+## `src/oyun.html` bölümleri (sırayla)
+dokular (canvas + normal map) → malzemeler → `put()` parça bazlı InstancedMesh → binalar (cephe, pencere, balkon, dükkân, çatı, cami) → zemin, yollar, kaldırım, yaya geçidi → çalı, ağaç, direk, araç → sokak eşyası → çevre silüeti → tabelalar, bulutlar → gün/saat ışığı → GTAO + bloom → kontroller → hareketli dünya (`life`) → mini harita → döngü ve otomatik kalite.
+
+- Koordinatlar: x = doğu, z = güney, metre; merkez mahalle sınır kutusunun ortası.
+- Rastgelelik tohumlu (`rnd()`): araya yeni `rnd()` çağrısı eklemek sonraki görünümleri değiştirir.
+- Tek bir binayı gerçeğine benzetmek için: binayı konumundan bulup kat/renk/cephe değerlerini ezen bir liste (ör. `data/duzeltmeler.json`) eklemek önerilir. Henüz yok.
+- `window.__dbg`: test için (`go, time, fly, stop, frame, me, solids`).
+- Three.js 0.160.0 sürümüne sabit.
+
+## Teslim kontrolü
+`python3 build.py && npm test`, sonra ekran görüntülerine bak.
