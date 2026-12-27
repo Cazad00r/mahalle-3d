@@ -7,7 +7,7 @@
 ## Proje sahibinin istekleri
 1. Haritadaki her şeyi güzel ve ayrıntılı 3D tasarla; birebir ölçek. **Önce gezilebilir evren**, oyun mekanikleri sonra.
 2. Şimdilik **yalnızca Cumhuriyet Mahallesi**. Diğer mahalleler sonra, aşama aşama.
-3. Şimdilik **bilgisayar sürümü**.
+3. **Bilgisayar ve telefon** birlikte çalışmalı (önce bilgisayar istendi, sonra telefon eklendi).
 4. Motor seçimi serbest bırakıldı; Three.js seçildi (kurulumsuz, tarayıcıda test edilebilir). Godot ancak sahibi isterse.
 
 ## Kurallar
@@ -27,6 +27,7 @@
 | `data/sokak_adlari.json` | OSM yol no → sokak adı (işletme adreslerinden çıkarıldı) |
 | `tools/mekan_indir.py`, `tools/mekan_hazirla.py` | İşletmeleri yeniden indirir / süzer (duckdb gerekir). Telefon, e-posta, kişi bilgisi alma |
 | `tools/bina_indir.py` | Bina izlerini yeniden indirir |
+| `tools/test_mobil.js` | Dokunmatik kontrol testi (dikey ve yatay) |
 | `tools/test.js` | Başsız tarayıcı testi ve ekran görüntüleri |
 | `dist/index.html` | Derlenmiş oyun. Elle düzenleme; `build.py` üretir |
 
@@ -40,4 +41,4 @@ dokular (canvas + normal map) → malzemeler → `put()` parça bazlı Instanced
 - Three.js 0.160.0 sürümüne sabit.
 
 ## Teslim kontrolü
-`python3 build.py && npm test`, sonra ekran görüntülerine bak.
+`python3 build.py && npm test && npm run test:mobil`, sonra ekran görüntülerine bak.

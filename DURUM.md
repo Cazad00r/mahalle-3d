@@ -11,6 +11,7 @@ Son güncelleme: 27.12.2026
 6. Düzeltmeler: bölünmüş caddelere refüj (bordür, çim, çalı, palmiye), tek renk çatılar, arsalarda ot ve daha çok ağaç, bulut/gökyüzü kenar çizgisi, daha sıcak gün batımı.
 7. Gerçekçilik ve canlılık: açık sıva tonları, duvarda kir/akıntı izi, camda ufuk yansıması, çıkma, çekme kat, çardak, çamaşır; ana caddede yan yana dükkânlar (dolu vitrin, tente, tabela, kepenk, tezgâh); dokulu palmiye, rüzgârda sallanan ağaçlar, kuş sürüleri, üretilmiş ortam sesleri (N), renk düzenleme. Uzak ayrıntılar çizilmiyor (sokakta ~4,3 → ~3,1 milyon üçgen).
 8. **Gerçek veriler:** Overture Maps kayıtlarından 70 gerçek işletme (ad + yaklaşık yer) cephelere yerleşti, uydurma dükkân adları kaldırıldı. Sokak/cadde adları işletme adreslerinden çıkarıldı (`data/sokak_adlari.json`), mavi levhalar eklendi. 7 okul, iki cami, Özel Çınar Hastanesi, Üstün Apt. (30 m). Orhan Ekinci Bulvarı'nın karşı tarafı da ayrıntılı.
+9. **Telefon sürümü:** aynı dosya cihazı kendisi tanır (`MOB`; adres sonuna `#mobil` / `#pc` yazarak zorlanır). Sol çubuk yürü/koş, sürükle bak, zıpla/uç düğmeleri, ☰ menü, dokununca büyüyen harita. Hafif ayar: ~0,65 milyon üçgen (PC ~3,1), daha kısa görüş, daha az araç/yaya, kare hızı düşerse kademeli azaltma (`adapt`). Test: `npm run test:mobil`.
 
 ## Bilinenler / eksikler
 - Gerçek ekran kartlı bir bilgisayarda performans ve görünüm henüz doğrulanmadı (yalnızca başsız tarayıcı).
@@ -19,7 +20,7 @@ Son güncelleme: 27.12.2026
 - Kat sayıları, renkler, cepheler, sokak eşyaları, trafik ve yayalar tahmin/kurgu.
 - Araçlar kavşakta birbirine yol vermez; yayalar araç beklemez.
 - İmleç kilidi gömülü görüntüleyicide çalışmayabilir (sürükleyerek bakılır).
-- Telefon kontrolleri bu sürümde yok.
+- Telefon sürümü yalnızca taklit edilen telefon ekranında denendi; gerçek telefonda akıcılık, ısınma ve bellek doğrulanmadı.
 
 ## Sıradaki adımlar
 1. Proje sahibinden bilgisayarda akıcılık ve görünüm geri bildirimi.

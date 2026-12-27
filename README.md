@@ -7,6 +7,8 @@ Harita verisinden kurulan, birebir ölçekli (1 birim = 1 metre), gezilebilir 3D
 
 WASD yürü · Shift koş · Boşluk zıpla · Fare bak · F uç (C alçal) · M harita · G kalite · alttaki çubuk saat
 
+Telefonda: sol çubuk yürü (sonuna kadar itince koşar) · sürükleyerek bak · haritaya dokun, yer seç · ☰ menü
+
 ## Derleme
 `python3 build.py` (ek Python paketi gerekmez)
 
