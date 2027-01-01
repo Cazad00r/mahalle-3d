@@ -25,7 +25,7 @@ if os.environ.get('SSL_CERT_FILE'): c.execute("set ca_cert_file='%s'"%os.environ
 f=[H+k for k in ls(rel+'theme=places/type=place/') if k.endswith('.parquet')]
 print(len(f))
 t=time.time()
-W="bbox.xmin between 35.8195 and 35.8405 and bbox.ymin between 37.0095 and 37.0255"
+W="bbox.xmin between 35.72402 and 35.93808 and bbox.ymin between 36.98027 and 37.07305"
 r=c.execute(f"select names.primary n,basic_category c,addresses[1].freeform a,confidence q,bbox.xmin x,bbox.ymin y,sources from read_parquet({f}) where {W}").fetchall()
 print(len(r),time.time()-t)
 json.dump([list(map(lambda v:v if isinstance(v,(str,float,int,type(None))) else str(v),q)) for q in r],open(sys.argv[1],'w'),ensure_ascii=False)

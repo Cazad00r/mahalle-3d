@@ -1,0 +1,2 @@
+@AGENTS.md
+@DURUM.md

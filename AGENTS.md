@@ -25,6 +25,7 @@
 | `data/ceyhan.osm.gz` | Tüm Ceyhan'ın OSM dışa aktarımı (sahibi verdi, 01.01.2027; ~19 x 10 km). Diğer mahalleler için kaynak |
 | `data/ceyhan_metre.json` | Aynı veri metre olarak: (0,0) = Orhan Ekinci x Hasan Cerit x Şehitler kavşağı, x doğu, y kuzey (oyunda z = -y) |
 | `tools/metreye_cevir.py` | Yukarıdaki dönüşüm (.osm, .osm.gz ya da OSM/Overpass .json) |
+| `data/binalar_microsoft.json.gz` | Tüm Ceyhan'ın 19.832 bina izi (oyun henüz kullanmıyor; biçimi `DURUM.md`'de) |
 | `data/binalar_microsoft.json` | Microsoft bina izleri (13.08.2026 sürümü; yükseklik yok) |
 | `data/mekanlar.json` | Gerçek işletmeler: ad `n`, tür `k`, sokak `s`, konum `p` (Overture Maps, 16.12.2026). Kapanan/yanlış olanı buradan sil ya da düzelt |
 | `data/sokak_adlari.json` | OSM yol no → sokak adı (işletme adreslerinden çıkarıldı) |

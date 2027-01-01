@@ -23,6 +23,23 @@ Son güncelleme: 01.01.2027
 - İmleç kilidi gömülü görüntüleyicide çalışmayabilir (sürükleyerek bakılır).
 - Telefon sürümü yalnızca taklit edilen telefon ekranında denendi; gerçek telefonda akıcılık, ısınma ve bellek doğrulanmadı.
 
+## YARIM KALAN İŞ: bütün Ceyhan'ı oyuna eklemek (01.01.2027)
+Sahibi verdiği Ceyhan haritasının **tamamını** oyunda istiyor. İş veri aşamasında durduruldu; **oyun kodu henüz değişmedi**, çalışan oyun hâlâ yalnızca Cumhuriyet.
+
+Hazır olanlar:
+- `data/ceyhan_metre.json`: tüm yollar, alanlar, yapılar (metre, meydan merkezli).
+- `data/binalar_microsoft.json.gz`: tüm kutudaki 19.832 bina izi. Her bina düz liste: [boylam,enlem,boylam,enlem,...] x 1.000.000, kapanış noktası yok. (Eski `binalar_microsoft.json` yalnızca Cumhuriyet çevresi; oyun şu an onu kullanıyor.)
+- `tools/mekan_indir.py` artık tüm kutuyu indirir (2.095 kayıt). `mekan_hazirla.py` henüz uyarlanmadı: adresi bilinmeyenlerin yığıldığı noktalar (35.8123,37.0276), (35.8122,37.0285), (35.8174,37.0247) ve (35.8281,37.0171) elenmeli.
+
+Önerilen yol (henüz yapılmadı):
+1. Dünyayı ~200 m hücrelere böl; oyuncunun yakınındaki hücreleri ayrıntılı kur, uzaktakileri sade göster, uzaklaşınca bellekten sil. Hepsi birden kurulamaz: 612 bina bile ~3 milyon üçgen.
+2. Hücre kurulumunu karelere yay (generator, kare başına ~5 ms), yoksa gezerken takılır.
+3. Rastgeleliği bina konumuna bağla ki görünüm sabit kalsın; uzak ve yakın görünüm aynı kat/rengi kullansın.
+4. Yollar, su ve alanlar tüm harita için tek seferde çizilebilir. Kaldırım, lamba, trafik ve yayalar yalnızca yerleşim içinde ve oyuncunun çevresinde.
+5. Mini harita oyuncunun çevresini, büyük harita tüm ilçeyi göstermeli; mahalle adı `place` noktalarından ve sınır ilişkilerinden; "Git" listesi.
+6. Ceyhan Nehri için `natural=water` alanları var; camiler (42) ve okullar OSM'de adlı.
+7. Kamera yakın düzlemi uçarken büyütülmeli (uzakta yol titremesi); gölgelendirici gürültüsünde büyük koordinat hassasiyetine dikkat.
+
 ## Sıradaki adımlar
 1. Proje sahibinden bilgisayarda akıcılık ve görünüm geri bildirimi.
 2. Sahibinin çekeceği sokak fotoğraflarıyla (iki taraf, yol, köşe + haritadaki yer) bir sokağı bina bina gerçeğe benzetmek.
