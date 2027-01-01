@@ -57,12 +57,16 @@ def cevirici(lat0, lon0):
     w = 1 - e2 * math.sin(f0) ** 2
     return P, math.radians(a / math.sqrt(w) * math.cos(f0)), math.radians(a * (1 - e2) / w ** 1.5)
 
+def merkez(N):
+    """Meydanın enlem/boylamı; N = {düğüm no: (enlem, boylam)}"""
+    m = [N[i] for i in MEYDAN if i in N]
+    return (sum(p[0] for p in m) / 4, sum(p[1] for p in m) / 4) if len(m) == 4 else MEYDAN_YEDEK
+
 def main():
     gir = sys.argv[1] if len(sys.argv) > 1 else ROOT + '/data/ceyhan.osm.gz'
     cik = sys.argv[2] if len(sys.argv) > 2 else ROOT + '/data/ceyhan_metre.json'
     N, el = oku(gir)
-    m = [N[i] for i in MEYDAN if i in N]
-    lat0, lon0 = (sum(p[0] for p in m) / 4, sum(p[1] for p in m) / 4) if len(m) == 4 else MEYDAN_YEDEK
+    lat0, lon0 = merkez(N)
     P, kx, ky = cevirici(lat0, lon0)
     ad = json.load(open(ROOT + '/data/sokak_adlari.json', encoding='utf-8'))
     eksik = 0

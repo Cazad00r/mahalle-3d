@@ -259,7 +259,7 @@ const blockedAt=(x,z)=>{for(const s of bh.get(x,z))if(inside(x,z,s.p))return tru
 // yerin düzlemleri
 const flat=(geo,m,y)=>{const o=new T.Mesh(geo,m);o.position.y=y;o.receiveShadow=true;S.add(o);return o};
 const worldUV=g=>{const p=g.attributes.position,u=new Float32Array(p.count*2);for(let i=0;i<p.count;i++){u[i*2]=p.getX(i);u[i*2+1]=p.getZ(i)}g.setAttribute('uv',new T.BufferAttribute(u,2));return g};
-const gg=new T.PlaneGeometry(M.W*2+1400,M.H*2+1400);gg.rotateX(-Math.PI/2);flat(worldUV(gg),weeds(vary(std({map:TX.ground,normalMap:NM.ground}),.55)),-.05);
+const gg=new T.PlaneGeometry(M.W*2+1400,M.H*2+1400);gg.rotateX(-Math.PI/2);gg.translate(M.C[0],0,M.C[1]);flat(worldUV(gg),weeds(vary(std({map:TX.ground,normalMap:NM.ground}),.55)),-.05);
 function ribbon(list,w,y,m,round=true){const v=[];for(const pts of list){for(let i=1;i<pts.length;i++){const a=pts[i-1],b=pts[i],dx=b[0]-a[0],dz=b[1]-a[1],l=Math.hypot(dx,dz)||1,nx=-dz/l*w/2,nz=dx/l*w/2;
 v.push(a[0]+nx,y,a[1]+nz,b[0]+nx,y,b[1]+nz,b[0]-nx,y,b[1]-nz,a[0]+nx,y,a[1]+nz,b[0]-nx,y,b[1]-nz,a[0]-nx,y,a[1]-nz)}
 if(round)for(const p of pts)for(let k=0;k<10;k++){const t=k*Math.PI/5,u=t+Math.PI/5;v.push(p[0],y,p[1],p[0]+Math.cos(u)*w/2,y,p[1]+Math.sin(u)*w/2,p[0]+Math.cos(t)*w/2,y,p[1]+Math.sin(t)*w/2)}}
@@ -324,9 +324,9 @@ for(let i=0;i<17;i++)put('frond','frond',x,h+.05,z,1,1,.8+rnd()*.3,i*2.4+rnd()*.
 for(const[x,z]of palmAt)palm(x,z);
 for(const a of M.areas){if(a.t==='parking'||a.t==='pitch')continue;const xs=a.p.map(v=>v[0]),zs=a.p.map(v=>v[1]),x0=Math.min(...xs),x1=Math.max(...xs),z0=Math.min(...zs),z1=Math.max(...zs);
 for(let k=0,n=0;k<600&&n<(x1-x0)*(z1-z0)/110;k++){const x=x0+rnd()*(x1-x0),z=z0+rnd()*(z1-z0);if(inside(x,z,a.p)&&free(x,z,1.5)){n++;rnd()<.2?palm(x,z):tree(x,z,.8+rnd()*.5)}}}
-for(let k=0,n=0;k<16000&&n<(MOB?520:900);k++){const x=(rnd()-.5)*M.W*2,z=(rnd()-.5)*M.H*2;if(inside(x,z,hp)&&roadDist(x,z)[0]<45&&free(x,z,2)){n++;tree(x,z,.6+rnd()*.5)}}
+for(let k=0,n=0;k<16000&&n<(MOB?520:900);k++){const x=M.C[0]+(rnd()-.5)*M.W*2,z=M.C[1]+(rnd()-.5)*M.H*2;if(inside(x,z,hp)&&roadDist(x,z)[0]<45&&free(x,z,2)){n++;tree(x,z,.6+rnd()*.5)}}
 // boş arsalarda kuru çalı, ot ve moloz
-for(let k=0,n=0;k<30000&&n<(MOB?1300:4200);k++){const x=(rnd()-.5)*M.W*2,z=(rnd()-.5)*M.H*2;if(!inside(x,z,hp)||roadDist(x,z)[0]<2.6||!free(x,z,1))continue;n++;
+for(let k=0,n=0;k<30000&&n<(MOB?1300:4200);k++){const x=M.C[0]+(rnd()-.5)*M.W*2,z=M.C[1]+(rnd()-.5)*M.H*2;if(!inside(x,z,hp)||roadDist(x,z)[0]<2.6||!free(x,z,1))continue;n++;
 const t=rnd();if(t<.62){const q=.18+rnd()*.38;put('fol','fol',x,q*.55,z,q*1.3,q,q*1.3,rnd()*6,pick([0x7d8a45,0xa39a58,0x5f8a38,0xb8a868]),true)}else{for(let i=0;i<4;i++){const q=.08+rnd()*.2;put('box','paint',x+rnd()-.5,q*.4,z+rnd()-.5,q*1.6,q,q,rnd()*6,pick([0xb3a894,0x9c7a62,0x8f8a80]),true,rnd()*.5)}}}
 // park etmiş araç modeli (yan profilden)
 const prof=(pts,w,bev)=>{const s=new T.Shape();s.moveTo(...pts[0]);pts.slice(1).forEach(p=>s.lineTo(...p));const g=new T.ExtrudeGeometry(s,{depth:w-bev*2,bevelThickness:bev,bevelSize:bev,bevelSegments:2});g.translate(0,0,-(w-bev*2)/2);return g};
@@ -421,7 +421,7 @@ const blocked=(x,z,r=.35)=>blockedAt(x+r,z)||blockedAt(x-r,z)||blockedAt(x,z+r)|
 const me={x:0,z:0,y:0,vy:0,yaw:0,pitch:0};
 {let bs=-1;for(const g of segs){if(g.t!=='residential')continue;const x=g.a[0],z=g.a[1],dx=g.b[0]-x,dz=g.b[1]-z,l=Math.hypot(dx,dz);if(l<2||!inside(x,z,hp)||blocked(x,z))continue;const ux=dx/l,uz=dz/l;let open_=true;for(let d=0;d<55&&open_;d+=2)for(const o of[-2,0,2])if(blockedAt(x+ux*d-uz*o,z+uz*d+ux*o))open_=false;if(!open_)continue;const n=solids.filter(f=>{const vx=f.cx-x,vz=f.cz-z,t=vx*ux+vz*uz;return t>5&&t<60&&Math.abs(vx*uz-vz*ux)<20}).length;if(n>bs){bs=n;Object.assign(me,{x,z,yaw:Math.atan2(ux,-uz),pitch:.06})}}}
 let fly=false;
-const boot=d=>{if(d.me&&d.v===4)Object.assign(me,d.me)};window.claude?.hot?.snapshot?.(()=>({me,v:4}));window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});
+const boot=d=>{if(d.me&&d.v===5)Object.assign(me,d.me)};window.claude?.hot?.snapshot?.(()=>({me,v:5}));window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});
 const keys={};
 const setFly=()=>{fly=!fly;if(fly)me.y=Math.max(me.y,35);else{me.y=0;me.vy=0;if(blocked(me.x,me.z))snap(me.x,me.z)}$('fly').setAttribute('aria-pressed',fly);$('tfly').setAttribute('aria-pressed',fly);$('tfly').textContent=fly?'İn':'Uç';document.body.classList.toggle('air',fly)};
 const shadowSize=n=>{sun.shadow.mapSize.setScalar(n);sun.shadow.map?.dispose();sun.shadow.map=null;R.shadowMap.needsUpdate=true};
@@ -497,14 +497,14 @@ for(const s of[0,1]){const e=s?1:-1;F.position.set(e*.09,.86,0);F.rotation.set(w
 E.scale.setScalar(1);for(const k in PB)PB[k].instanceMatrix.needsUpdate=true;tailM.emissiveIntensity=night*3;headM.emissiveIntensity=night*6}
 // harita
 const mp=$('map'),mg=mp.getContext('2d'),k=900/(M.H*2);mp.height=900;mp.width=Math.round(M.W*2*k);
-const q=p=>[(p[0]+M.W)*k,(p[1]+M.H)*k];
+const q=p=>[(p[0]-M.C[0]+M.W)*k,(p[1]-M.C[1]+M.H)*k];
 const base=document.createElement('canvas');base.width=mp.width;base.height=mp.height;{const g=base.getContext('2d');
 const path=p=>{g.beginPath();p.forEach((v,i)=>i?g.lineTo(...q(v)):g.moveTo(...q(v)))};
 g.fillStyle='#333d47';g.fillRect(0,0,base.width,base.height);path(hp);g.fillStyle='#4a4436';g.fill();
 M.areas.forEach(a=>{path(a.p);g.fillStyle='#55803f';g.fill()});g.fillStyle='#b9b2a4';M.b.forEach(b=>{path(b.p);g.fillStyle=b.k?'#e8a34c':'#b9b2a4';g.fill()});
 M.roads.forEach(r=>{path(r.p);g.strokeStyle=['primary','trunk','secondary','tertiary'].includes(r.t)?'#f2c14e':'#eef1f4';g.lineWidth=Math.max(1.5,(WID[r.t]||5)*k*.8);g.stroke()});
 path(hp);g.strokeStyle='#ff8c1a';g.lineWidth=3;g.stroke()}
-mp.onpointerdown=e=>{if(MOB&&!mp.classList.contains('big')){mp.classList.add('big');return}const r=mp.getBoundingClientRect();snap((e.clientX-r.left)/r.width*M.W*2-M.W,(e.clientY-r.top)/r.height*M.H*2-M.H);me.y=fly?me.y:0;mp.classList.remove('big')};
+mp.onpointerdown=e=>{if(MOB&&!mp.classList.contains('big')){mp.classList.add('big');return}const r=mp.getBoundingClientRect();snap((e.clientX-r.left)/r.width*M.W*2-M.W+M.C[0],(e.clientY-r.top)/r.height*M.H*2-M.H+M.C[1]);me.y=fly?me.y:0;mp.classList.remove('big')};
 // döngü
 let shN=0,last=performance.now(),t2=0,clockT=0;
 function update(dt,now){
@@ -512,7 +512,7 @@ life(dt);
 const f=((keys.KeyW||keys.ArrowUp)?1:0)-((keys.KeyS||keys.ArrowDown)?1:0)-jy,s=(keys.KeyD?1:0)-(keys.KeyA?1:0)+jx;
 me.yaw+=((keys.ArrowRight?1:0)-(keys.ArrowLeft?1:0))*dt*1.9;
 const run=keys.ShiftLeft||keys.ShiftRight||jrun,sp=(fly?(run?70:25):(run?7:2.6))*dt/Math.max(1,Math.hypot(f,s)),sy=Math.sin(me.yaw),cy=Math.cos(me.yaw),mx=(sy*f+cy*s)*sp,mz=(-cy*f+sy*s)*sp;
-const nx=Math.max(-M.W-100,Math.min(M.W+100,me.x+mx)),nz=Math.max(-M.H-100,Math.min(M.H+100,me.z+mz));
+const nx=Math.max(M.C[0]-M.W-100,Math.min(M.C[0]+M.W+100,me.x+mx)),nz=Math.max(M.C[1]-M.H-100,Math.min(M.C[1]+M.H+100,me.z+mz));
 if(fly){me.x=nx;me.z=nz;me.y=Math.max(3,Math.min(350,me.y+((keys.Space?1:0)-(keys.KeyC?1:0))*dt*(run?60:22)))}
 else{if(!blocked(nx,me.z))me.x=nx;if(!blocked(me.x,nz))me.z=nz;if(keys.Space&&me.y===0)me.vy=4.2;me.vy-=12*dt;me.y=Math.max(0,me.y+me.vy*dt);if(!me.y)me.vy=0}
 hear(dt,!fly&&(f||s)&&!me.y,run);

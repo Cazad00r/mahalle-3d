@@ -1,5 +1,5 @@
 # data/ -> build/map.json : harita ve bina izlerini oyunun okuduğu veriye çevirir
-import json, math, os
+import json, math, os, sys
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 import xml.etree.ElementTree as ET
 r=ET.parse(ROOT+'/data/harita.osm').getroot()
@@ -18,16 +18,19 @@ def inside(x,y,p):
         if (p[i][1]>y)!=(p[j][1]>y) and x<(p[j][0]-p[i][0])*(y-p[i][1])/(p[j][1]-p[i][1])+p[i][0]: c=not c
         j=i
     return c
-lon=[p[0] for p in ring]; lat=[p[1] for p in ring]
-lo0=(min(lon)+max(lon))/2; la0=(min(lat)+max(lat))/2
-kx=111320*math.cos(math.radians(la0)); ky=110960
-P=lambda lo,la:[round((lo-lo0)*kx,1),round(-(la-la0)*ky,1)]
+# (0,0) = Orhan Ekinci x Hasan Cerit x Şehitler kavşağı; x doğu, z güney (z = -y)
+sys.dont_write_bytecode=True; sys.path.insert(0,ROOT+'/tools')
+from metreye_cevir import cevirici, merkez
+_xy,_,_=cevirici(*merkez({k:(v[1],v[0]) for k,v in N.items()}))
+def P(lo,la):
+    x,y=_xy(la,lo); return [round(x,1),round(-y,1)]
 hood=[P(*p) for p in ring]
+hx=[p[0] for p in hood]; hz=[p[1] for p in hood]
 def seg(p,a,b):
     dx,dz=b[0]-a[0],b[1]-a[1]; t=max(0,min(1,((p[0]-a[0])*dx+(p[1]-a[1])*dz)/(dx*dx+dz*dz or 1)))
     return math.hypot(p[0]-a[0]-t*dx,p[1]-a[1]-t*dz)
 def near(p,m): return inside(p[0],p[1],hood) or any(seg(p,hood[i],hood[i+1])<m for i in range(len(hood)-1))
-out={'hood':hood,'W':round((max(lon)-min(lon))*kx/2+70),'H':round((max(lat)-min(lat))*ky/2+70),'roads':[],'areas':[],'b':[],'water':[],'rail':[],'cevre':[],'cevre_yol':[]}
+out={'hood':hood,'C':[round((min(hx)+max(hx))/2,1),round((min(hz)+max(hz))/2,1)],'W':round((max(hx)-min(hx))/2+70),'H':round((max(hz)-min(hz))/2+70),'roads':[],'areas':[],'b':[],'water':[],'rail':[],'cevre':[],'cevre_yol':[]}
 def tags(e): return {x.get('k'):x.get('v') for x in e.findall('tag')}
 osmb=[]
 SOKAK=json.load(open(ROOT+'/data/sokak_adlari.json',encoding='utf-8'))  # işletme adreslerinden çıkarıldı (OSM yol no -> ad)

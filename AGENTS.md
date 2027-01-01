@@ -37,7 +37,7 @@
 ## `src/oyun.html` bölümleri (sırayla)
 dokular (canvas + normal map) → malzemeler → `put()` parça bazlı InstancedMesh → binalar (cephe, pencere, balkon, dükkân, çatı, cami) → zemin, yollar, kaldırım, yaya geçidi → çalı, ağaç, direk, araç → sokak eşyası → çevre silüeti → tabelalar, bulutlar → gün/saat ışığı → GTAO + bloom → kontroller → hareketli dünya (`life`) → mini harita → döngü ve otomatik kalite.
 
-- Koordinatlar: x = doğu, z = güney, metre; merkez mahalle sınır kutusunun ortası.
+- Koordinatlar: x = doğu, z = güney, metre; (0,0) = Orhan Ekinci x Hasan Cerit x Şehitler kavşağı; dönüşüm `tools/metreye_cevir.py` içinde, `data/ceyhan_metre.json` ile aynı (z = -y). `M.C` mahalle kutusunun ortası (mini harita ve sınırlar için).
 - Rastgelelik tohumlu (`rnd()`): araya yeni `rnd()` çağrısı eklemek sonraki görünümleri değiştirir.
 - Tek bir binayı gerçeğine benzetmek için: binayı konumundan bulup kat/renk/cephe değerlerini ezen bir liste (ör. `data/duzeltmeler.json`) eklemek önerilir. Henüz yok.
 - `window.__dbg`: test için (`go, time, fly, stop, frame, me, solids`).
