@@ -1,6 +1,6 @@
 # Durum: nerede kalındı
 
-Son güncelleme: 27.12.2026
+Son güncelleme: 01.01.2027
 
 ## Yapılanlar
 1. İlk mobil prototip: tüm harita alanı, tahmini binalar.
@@ -12,6 +12,7 @@ Son güncelleme: 27.12.2026
 7. Gerçekçilik ve canlılık: açık sıva tonları, duvarda kir/akıntı izi, camda ufuk yansıması, çıkma, çekme kat, çardak, çamaşır; ana caddede yan yana dükkânlar (dolu vitrin, tente, tabela, kepenk, tezgâh); dokulu palmiye, rüzgârda sallanan ağaçlar, kuş sürüleri, üretilmiş ortam sesleri (N), renk düzenleme. Uzak ayrıntılar çizilmiyor (sokakta ~4,3 → ~3,1 milyon üçgen).
 8. **Gerçek veriler:** Overture Maps kayıtlarından 70 gerçek işletme (ad + yaklaşık yer) cephelere yerleşti, uydurma dükkân adları kaldırıldı. Sokak/cadde adları işletme adreslerinden çıkarıldı (`data/sokak_adlari.json`), mavi levhalar eklendi. 7 okul, iki cami, Özel Çınar Hastanesi, Üstün Apt. (30 m). Orhan Ekinci Bulvarı'nın karşı tarafı da ayrıntılı.
 9. **Telefon sürümü:** aynı dosya cihazı kendisi tanır (`MOB`; adres sonuna `#mobil` / `#pc` yazarak zorlanır). Sol çubuk yürü/koş, sürükle bak, zıpla/uç düğmeleri, ☰ menü, dokununca büyüyen harita. Hafif ayar: ~0,65 milyon üçgen (PC ~3,1), daha kısa görüş, daha az araç/yaya, kare hızı düşerse kademeli azaltma (`adapt`). Test: `npm run test:mobil`.
+10. Tüm Ceyhan'ın OSM verisi eklendi ve meydan merkezli metreye çevrildi (`data/ceyhan_metre.json`). **Oyun henüz bunu kullanmıyor**; oyunun merkezi hâlâ mahalle sınır kutusunun ortası ve ölçeği sabit katsayılı (yaklaşık %0,1 fark).
 
 ## Bilinenler / eksikler
 - Gerçek ekran kartlı bir bilgisayarda performans ve görünüm henüz doğrulanmadı (yalnızca başsız tarayıcı).
